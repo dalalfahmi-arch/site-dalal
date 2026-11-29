@@ -3,7 +3,7 @@
    statiques en reçoivent le même rendu à la génération (contenu de secours).
    Pour changer un tarif : modifier ici, et nulle part ailleurs.
    Montants en nombres ; les chaînes « 8 500 DH » en sont dérivées.
-   Jetons des libellés : {total} prix global en DH, {p0} et {p1} versements en DH. */
+   Jeton des libellés : {total} prix global en DH. */
 window.NEYBRAS_CONFIG = {
   brand: 'Neybras',
   site: 'https://neybras.com',
@@ -22,10 +22,10 @@ window.NEYBRAS_CONFIG = {
       deliveryLine: 'Livraison : 7 jours ouvrés après réception de vos éléments.',
       paymentTitle: 'Paiement en deux fois',
       payments: [
-        { label: 'à la commande', mad: 2750, xof: 175000 },
-        { label: 'à la livraison', mad: 2750, xof: 175000 }
+        { label: 'à la commande', pct: 50 },
+        { label: 'à la livraison', pct: 50 }
       ],
-      microcopy: 'Offre Site Essentiel : {total}. Paiement en deux fois : {p0} à la commande, {p1} à la livraison.'
+      microcopy: 'Offre Site Essentiel : {total}. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.'
     },
     vitrine: {
       name: 'Site Vitrine',
@@ -35,9 +35,9 @@ window.NEYBRAS_CONFIG = {
       deliveryLine: 'Livraison : 15 jours ouvrés.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
-        { label: 'à la commande (40 %)', mad: 4600, xof: 300000 },
-        { label: 'à la validation de la maquette (30 %)', mad: 3450, xof: 225000 },
-        { label: 'à la mise en ligne (30 %)', mad: 3450, xof: 225000 }
+        { label: 'à la commande', pct: 40 },
+        { label: 'à la validation de la maquette', pct: 30 },
+        { label: 'à la mise en ligne', pct: 30 }
       ],
       microcopy: 'Offre Site Vitrine : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
     },
