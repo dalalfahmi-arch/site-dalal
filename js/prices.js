@@ -8,7 +8,7 @@
      data-price-inline="cle" prix en une ligne (DH / F CFA), pour un libellé
      data-pay="cle"        modalités sur une ligne
      data-pay-block="cle"  modalités en bloc : titre puis une ligne par versement ou jalon
-     data-text="cle.champ" libellé de la config (ex. microcopy), jetons {total} {p0} {p1}
+     data-text="cle.champ" libellé de la config (ex. microcopy), jeton {total}
      data-money="cle.chemin" montant en DH (ex. vitrine.payments.0) */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) { module.exports = factory; }
@@ -43,7 +43,9 @@
   function payCompact(key) {
     var o = CFG.offers[key];
     if (o.payments) {
-      return o.paymentTitle + ' : ' + o.payments.map(function (p) { return mad(p.mad) + ' ' + p.label; }).join(', ') + '.';
+      var parts = o.payments.map(function (p) { return p.pct + ' % ' + p.label; });
+      var last = parts.pop();
+      return o.paymentTitle + ' : ' + (parts.length > 1 ? parts.join(', ') + ', ' + last : parts[0] + ' et ' + last) + '.';
     }
     if (o.steps) {
       return o.paymentTitle + ' : ' + o.steps.map(function (s) { return s.label.replace(/^à la /, ''); }).join(', ') + '.';
@@ -54,7 +56,7 @@
   function payBlock(key) {
     var o = CFG.offers[key];
     var lines = o.payments
-      ? o.payments.map(function (p) { return allCur(p, ' · ') + ' ' + p.label; })
+      ? o.payments.map(function (p) { return p.pct + ' % ' + p.label; })
       : (o.steps || []).map(function (s) { return s.line; });
     return '<strong class="pay__title">' + o.paymentTitle + '</strong>' +
       lines.map(function (l) { return '<span class="pay__line">' + l + '</span>'; }).join('');
@@ -64,9 +66,7 @@
     var o = CFG.offers[key];
     var t = o && o[field];
     if (typeof t !== 'string') { return ''; }
-    return t.replace('{total}', mad(o.price.mad))
-      .replace('{p0}', o.payments ? mad(o.payments[0].mad) : '')
-      .replace('{p1}', o.payments ? mad(o.payments[1].mad) : '');
+    return t.replace('{total}', mad(o.price.mad));
   }
 
   function ldOffer(key, url) {
