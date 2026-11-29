@@ -681,3 +681,19 @@ p, li { text-wrap: pretty; }
 .section--nuit .offer-card__toggle { color: var(--bronze-clair); }
 
 .offer-card--featured .offer-card__toggle { color: var(--bronze-clair); }
+
+/* --- Parcours d'entrée (accueil) : trois cartes de même format -------------- */
+.parcours-card {
+  display: flex; flex-direction: column; background: var(--blanc); border: 1px solid var(--filet);
+  border-radius: var(--radius); padding: 1.8rem 1.6rem 1.6rem; box-shadow: var(--shadow-sm);
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+}
+.parcours-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.parcours-card__who { font-size: .78125rem; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; color: var(--bronze); margin: 0 0 .9rem; }
+.parcours-card h3 { font-size: 1.3rem; line-height: 1.25; margin-bottom: 1.2rem; }
+.parcours-card__offer { margin: auto 0 1rem; padding-top: 1rem; border-top: 1px solid var(--filet); font-family: var(--font-titre); font-size: 1.1rem; color: var(--nuit); }
+.parcours-card__offer span { display: block; font-family: var(--font-courant); font-size: .78125rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--texte-doux); margin-bottom: .2rem; }
+.parcours-card .about__link { margin-top: 0; }
+
+.hero__actions .btn { padding-inline: 1.2rem; }
+@media (min-width: 981px) { .parcours-card__who { min-height: 2.9em; } }
