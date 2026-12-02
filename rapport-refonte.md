@@ -3,7 +3,7 @@
 ## État, à lire d'abord
 - **La refonte est déjà en ligne** : PR 17 fusionnée le 2 décembre, à votre demande (« publie le site »).
 - Ce troisième passage ajoute des corrections sur `feat/refonte-conversion`, dans une **PR en brouillon**. Elles ne sont **pas** en ligne.
-- **Attention :** cette PR désactive le programme pilote, comme demandé dans le dernier cahier. Il est aujourd'hui affiché en ligne, après votre réponse « Pas encore de clients ». La fusionner le fera disparaître. Pour le garder : `actif: true` dans `js/config.js`.
+- **Programme pilote :** il reste affiché, comme en ligne, après votre décision sur la PR 18.
 
 ## 1. Lighthouse mobile
 ### En ligne, même outil que la référence (PageSpeed Insights, état publié par la PR 17)
@@ -77,7 +77,7 @@ Sites web pour avocats, Site Essentiel, Site Vitrine, Site Autorité, Sérénit�
 - Aucune URL renommée.
 
 ## 5. Éléments à valider
-- **Programme pilote** : désactivé par défaut dans cette PR (voir « État »).
+- **Programme pilote** : activé (`pilote.actif: true`), à votre demande.
 - **Étiquettes « fictif »** : visibles à l'écran sur les 3 aperçus de l'accueil et les 3 de la page Aperçus, à 375 et 1440 px. En arabe : sans objet.
 - **Blocs masqués** : packs, « Qui vous répond », photographe, témoignages, modalités pilotes : tous invisibles sur l'accueil.
 
@@ -107,7 +107,7 @@ Un clic sur « Réserver » sans lien de réservation déclenche trois événeme
 - FAQ des données structurées identique au texte visible.
 - RTL : sans objet, aucune page en arabe.
 
-## Grille de conversion de cette PR : 9/10 (auto-évaluation)
+## Grille de conversion de cette PR : 10/10 (auto-évaluation)
 | # | Critère | Note | Justification |
 |---|---|---|---|
 | 1 | Hero : quoi, pour qui, combien de temps | 1 | Les trois y sont ; délai du Vitrine avec conditions. Sous-titre long. |
@@ -117,14 +117,13 @@ Un clic sur « Réserver » sans lien de réservation déclenche trois événeme
 | 5 | Textes, photos, domaine et hébergement | 1 | Quatre étapes, encart photos, calculateur. |
 | 6 | Trois aperçus étiquetés | 1 | Vérifiés à l'écran ; vignettes simplifiées. |
 | 7 | Preuve réelle | 1 | Magazine, cadre déontologique, engagements. |
-| 8 | Témoignages ou programme pilote | **0** | Aucun témoignage ; pilote désactivé. Passe à 1 si vous l'activez. |
+| 8 | Témoignages ou programme pilote | 1 | Aucun témoignage ; programme pilote affiché. |
 | 9 | Contact humain ou section masquée | 1 | Masquée ; personne n'est identifiable pour le visiteur. |
 | 10 | Mobile et Lighthouse | 1 | Objectifs atteints en ligne ; en local la performance varie. |
 
 ## Données à me fournir
 | Donnée | Fichier de config | Effet sur la page |
 |---|---|---|
-| Confirmation du programme pilote | `js/config.js` > `pilote.actif` | Affiche le bloc |
 | Avantage et nombre de places | `js/config.js` > `pilote` | Complète le bloc |
 | Lien de réservation | `js/config.js` > `booking.url` | Les boutons quittent WhatsApp |
 | Prix F CFA et confirmation du pack à 14 500 DH | `js/config.js` > `packs` | Affiche le pack |
