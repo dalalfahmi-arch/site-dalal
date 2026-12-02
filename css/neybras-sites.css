@@ -239,3 +239,17 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .compare-wrap { display: none; }
   .compare-cards { display: grid; gap: 1.1rem; }
 }
+
+/* --- Offres : exclusions et comparatif ----------------------------------- */
+.offer-card__excl { font-size: .84rem; color: var(--texte-doux); border-top: 1px solid var(--filet); padding-top: .8rem; margin: 0 0 1.2rem; }
+.offer-card--featured .offer-card__excl { color: rgba(255,255,255,0.82); border-top-color: rgba(255,255,255,0.18); }
+.compare-offres { max-width: 980px; margin: 2.5rem auto 0; overflow-x: auto; }
+.compare-offres .compare { min-width: 720px; }
+.compare-offres .compare td { width: 24%; vertical-align: top; }
+.compare-offres .compare tbody th { width: 22%; position: sticky; left: 0; background: var(--blanc); }
+@media (max-width: 600px) {
+  .compare-offres .compare th, .compare-offres .compare td { padding: .6rem .55rem; font-size: .8125rem; }
+  .compare-offres .compare { min-width: 620px; }
+  .compare-offres .compare tbody th { min-width: 104px; max-width: 104px; }
+  .compare-offres .compare .price__main { font-size: 1.05rem; }
+}

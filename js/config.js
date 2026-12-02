@@ -30,7 +30,7 @@ window.NEYBRAS_CONFIG = {
     vitrine: {
       name: 'Site Vitrine',
       price: { mad: 11500, xof: 750000 },
-      /* Option bilingue : Français / Arabe ou Français / Anglais (incluse dans le Site Autorité). */
+      /* Option bilingue : une langue supplémentaire parmi FR, EN, AR (le Site Autorité en inclut deux). Trilingue sur devis. */
       multilingue: { mad: 2500, xof: 160000 },
       deliveryLine: 'Livraison : 15 jours ouvrés.',
       paymentTitle: 'Paiement en trois fois',
