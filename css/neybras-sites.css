@@ -296,3 +296,87 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .section--nuit .compare-offres--seul .compare { border-color: rgba(177,163,134,0.5); }
 .section--nuit .compare-offres--seul .compare .btn--bordeaux { background: #0B131D; color: #F3F2ED; }
 .section--nuit .compare-offres--seul .compare tr > :nth-child(4) .btn--bordeaux { background: #F3F2ED; color: #0B131D; }
+
+/* ===== Refonte de conversion ============================================ */
+.hero--simple { padding-bottom: 2.4rem; }
+.hero--simple .hero__text { max-width: 52rem; }
+.hero__tertiaire { margin: .9rem 0 0; font-size: .95rem; }
+.hero__tertiaire a, .lien-texte, .compare__note a, .faq__item a { text-decoration: underline; text-underline-offset: 3px; }
+.hero__puces { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; list-style: none; margin: 1.2rem 0 0; padding: 0; color: var(--texte-doux); font-size: .92rem; }
+.hero__puces li::before, .garanties li::before { content: "✓ "; }
+
+.exemples { padding: 1.6rem 0 2.4rem; }
+.exemples__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.exemple { display: flex; flex-direction: column; gap: .45rem; min-width: 0; text-decoration: none; color: inherit; }
+.exemple__ecran { display: flex; flex-direction: column; justify-content: center; aspect-ratio: 16 / 9; padding: 8%; border-radius: 8px; border: 1px solid rgba(15,27,45,.14); background: var(--e-bg); color: var(--e-ink); overflow: hidden; }
+.exemple__ecran b { font-family: var(--font-titre); font-weight: 500; font-size: clamp(.78rem, 1.6vw, 1.35rem); line-height: 1.2; overflow-wrap: break-word; }
+.exemple__ecran i { display: block; width: 34%; height: 3px; margin-top: 8%; background: var(--e-acc); }
+.exemple__label { font-size: .75rem; color: var(--texte-doux); line-height: 1.35; }
+.exemple__offre { font-weight: 600; font-size: .95rem; }
+.exemple__voir { font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; }
+
+.etapes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; list-style: none; margin: 0 0 1.6rem; padding: 0; counter-reset: etape; }
+.etapes li { counter-increment: etape; padding: 1.2rem; border: 1px solid rgba(15,27,45,.14); border-radius: 10px; background: #fff; }
+.etapes li::before { content: counter(etape); font-family: var(--font-titre); font-size: 1.6rem; }
+.deux-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.encart { padding: 1.3rem 1.4rem; border: 1px solid rgba(15,27,45,.14); border-radius: 10px; background: #fff; color: var(--nuit); }
+.encart h3 { margin-top: 0; }
+.encart ul { margin: .4rem 0 0; padding-left: 1.1rem; }
+.encart summary { cursor: pointer; font-weight: 600; }
+
+.compare tr.compare__exclu th, .compare tr.compare__exclu td { font-weight: 400; font-size: .85rem; }
+.glossaire summary { display: inline; cursor: pointer; font-size: .85rem; text-decoration: underline dotted; text-underline-offset: 3px; }
+.glossaire span { display: block; font-size: .88rem; margin: .3rem 0; }
+
+.budget { margin-top: 2.4rem; }
+.budget__totaux { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.4rem; }
+.budget__totaux strong { display: block; font-family: var(--font-titre); font-weight: 500; font-size: 1.45rem; }
+.calc { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+.calc[hidden], [data-packs][hidden], [data-temoignages][hidden], [data-pilote][hidden], [data-qui][hidden] { display: none; }
+.calc fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
+.calc legend { font-weight: 600; margin-bottom: .3rem; }
+.calc label { display: flex; align-items: center; gap: .5rem; min-height: 40px; }
+.calc__lignes { list-style: none; margin: 0 0 .8rem; padding: 0; }
+.calc__lignes li { display: flex; justify-content: space-between; gap: 1rem; padding: .4rem 0; border-bottom: 1px solid rgba(15,27,45,.1); }
+.calc__total { display: block; font-family: var(--font-titre); font-size: 1.8rem; margin: .2rem 0 .8rem; }
+.pack__prix { font-weight: 600; }
+.garanties { list-style: none; padding: 0; margin: 0; }
+.ligne-autres { text-align: center; margin: 1.6rem 0 0; }
+.brief details { margin-bottom: 1.2rem; }
+.brief details summary { cursor: pointer; font-weight: 600; margin-bottom: .8rem; }
+.barre-mobile { display: none; }
+
+@media (max-width: 900px) {
+  .etapes { grid-template-columns: 1fr 1fr; }
+  .deux-col, .calc, .budget__totaux { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .exemples__grid { gap: .55rem; }
+  .exemple__label { font-size: .68rem; }
+  .exemple__offre, .exemple__voir { font-size: .8rem; }
+  .exemple__ecran { aspect-ratio: 3 / 4; }
+  .etapes { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .wa-float { display: none !important; }
+  body.a-barre { padding-bottom: 76px; }
+  .barre-mobile { display: flex; gap: .6rem; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: .6rem .8rem calc(.6rem + env(safe-area-inset-bottom)); background: #F3F2ED; border-top: 1px solid rgba(15,27,45,.16); }
+  .barre-mobile .btn { flex: 1; justify-content: center; }
+  .barre-mobile__wa { display: flex; align-items: center; justify-content: center; width: 52px; border-radius: 8px; border: 1px solid #0B131D; color: #0B131D; }
+  .barre-mobile__wa svg { width: 24px; height: 24px; }
+}
+
+/* Accueil mobile : le bouton principal tient dans le premier écran */
+.hero.hero--simple { min-height: 0; }
+@media (max-width: 600px) {
+  .hero.hero--simple { padding-top: 6.2rem; }
+  .hero--simple .hero__title { font-size: 2.1rem; }
+  .hero--simple .hero__lead { font-size: 1rem; line-height: 1.55; }
+}
+
+.apres-ligne { margin: 1.2rem auto 0; text-align: center; font-size: 1rem; }
+.apres-ligne a { text-decoration: underline; text-underline-offset: 3px; }
+.section--nuit .apres-ligne, .section--nuit .apres-ligne a, .section--nuit .apres-ligne strong { color: #F3F2ED; }
+.etiquette-fictif { display: inline-block; margin-bottom: .6rem; padding: .35rem .7rem; border: 1px solid currentColor; border-radius: 4px; font-size: .85rem; font-weight: 600; color: #0B131D; background: #fff; }
+.lien-budget { margin-top: .9rem; font-size: .95rem; }
+.lien-budget a { text-decoration: underline; text-underline-offset: 3px; }

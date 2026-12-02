@@ -14,6 +14,36 @@ window.NEYBRAS_CONFIG = {
     { key: 'xof', label: 'F CFA TTC', iso: 'XOF' }
   ],
 
+  /* ── Refonte de conversion ──────────────────────────────────────────
+     Une valeur vide masque l'élément correspondant sur le site. */
+
+  /* Lien de prise de rendez-vous en ligne (https://…). Vide : les boutons ouvrent WhatsApp. */
+  booking: { url: '' },
+
+  /* Forfait annuel nom de domaine + hébergement (déjà publié sur /offres). */
+  hebergement: { mad: 1200, xof: 76000 },
+
+  /* Packs : À CONFIRMER PAR LE PROPRIÉTAIRE. Un pack ne s'affiche que si
+     confirme vaut true ET que ses deux prix (DH et F CFA) sont renseignés. */
+  packs: [
+    { nom: 'Pack Cabinet prêt à publier', contenu: 'Site Vitrine, deuxième langue, nom de domaine et hébergement la première année.',
+      mad: 14500, xof: null, confirme: false },
+    { nom: 'Pack Je m’installe', contenu: 'Site Essentiel, nom de domaine et hébergement la première année, aide à la présentation du cabinet.',
+      mad: null, xof: null, confirme: false }
+  ],
+
+  /* Photographe partenaire : affiché seulement si confirme vaut true. */
+  photographe: { confirme: false, texte: '' },
+
+  /* « Qui vous répond » : section masquée tant que afficher vaut false. */
+  quiRepond: { afficher: false, nom: '', fonction: '', presentation: '', photo: '', email: '' },
+
+  /* Programme cabinets pilotes. DÉSACTIVÉ tant que le propriétaire n'a pas confirmé la phrase.
+     Pour l'afficher : actif: true, et phrase = l'une des deux, selon le cas réel :
+     - aucun client référencé : 'Neybras cherche ses premiers cabinets partenaires.'
+     - déjà des clients : 'Nous ouvrons quelques places pour de nouveaux cabinets partenaires.' */
+  pilote: { actif: true, phrase: 'Neybras cherche ses premiers cabinets partenaires.', avantage: '', places: null },
+
   offers: {
     /* ── Sites web — prix fixes, sans « à partir de » ── */
     essentiel: {
