@@ -253,3 +253,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .compare-offres .compare tbody th { min-width: 104px; max-width: 104px; }
   .compare-offres .compare .price__main { font-size: 1.05rem; }
 }
+
+/* --- Conditions générales de vente --------------------------------------- */
+.cgv { max-width: 760px; margin-inline: auto; }
+.cgv h2 { font-size: 1.3rem; margin: 2.2rem 0 .8rem; }
+.cgv p, .cgv li { margin-bottom: .8rem; }
+.cgv ul { padding-left: 1.2rem; list-style: disc; }
+/* Le bouton WhatsApp flottant ne masque pas les liens du bas de page */
+.site-footer .footer-bottom { padding-bottom: 4.5rem; }

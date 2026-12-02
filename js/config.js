@@ -10,8 +10,8 @@ window.NEYBRAS_CONFIG = {
 
   /* Ordre d'affichage : DH d'abord, puis F CFA (XOF/XAF). */
   currencies: [
-    { key: 'mad', label: 'DH',    iso: 'MAD' },
-    { key: 'xof', label: 'F CFA', iso: 'XOF' }
+    { key: 'mad', label: 'DH TTC',    iso: 'MAD' },
+    { key: 'xof', label: 'F CFA TTC', iso: 'XOF' }
   ],
 
   offers: {
@@ -19,7 +19,7 @@ window.NEYBRAS_CONFIG = {
     essentiel: {
       name: 'Site Essentiel',
       price: { mad: 5500, xof: 350000 },
-      deliveryLine: 'Livraison : 7 jours ouvrés après réception de vos éléments.',
+      deliveryLine: 'Livraison : 7 jours ouvrés à compter de la réception de l\'acompte et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en deux fois',
       payments: [
         { label: 'à la commande', pct: 50 },
@@ -32,7 +32,7 @@ window.NEYBRAS_CONFIG = {
       price: { mad: 11500, xof: 750000 },
       /* Option bilingue : une langue supplémentaire parmi FR, EN, AR (le Site Autorité en inclut deux). Trilingue sur devis. */
       multilingue: { mad: 2500, xof: 160000 },
-      deliveryLine: 'Livraison : 15 jours ouvrés.',
+      deliveryLine: 'Livraison : 15 jours ouvrés à compter de la réception de l\'acompte, de la tenue de l\'entretien éditorial et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
         { label: 'à la commande', pct: 40 },
@@ -44,7 +44,7 @@ window.NEYBRAS_CONFIG = {
     autorite: {
       name: 'Site Autorité',
       price: { mad: 19500, xof: 1250000 },
-      deliveryLine: 'Livraison : 3 à 4 semaines.',
+      deliveryLine: 'Livraison : 3 à 4 semaines à compter de la réception de l\'acompte, de la tenue de l\'entretien éditorial et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement étalé sur 3 ou 4 échéances',
       steps: [
         { label: 'selon le calendrier de production', line: 'Selon le calendrier de production.' }
