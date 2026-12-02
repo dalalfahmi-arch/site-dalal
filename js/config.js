@@ -38,8 +38,11 @@ window.NEYBRAS_CONFIG = {
   /* « Qui vous répond » : section masquée tant que afficher vaut false. */
   quiRepond: { afficher: false, nom: '', fonction: '', presentation: '', photo: '', email: '' },
 
-  /* Programme cabinets pilotes : modalités à définir. */
-  pilote: { avantage: '', places: null },
+  /* Programme cabinets pilotes. DÉSACTIVÉ tant que le propriétaire n'a pas confirmé la phrase.
+     Pour l'afficher : actif: true, et phrase = l'une des deux, selon le cas réel :
+     - aucun client référencé : 'Neybras cherche ses premiers cabinets partenaires.'
+     - déjà des clients : 'Nous ouvrons quelques places pour de nouveaux cabinets partenaires.' */
+  pilote: { actif: false, phrase: '', avantage: '', places: null },
 
   offers: {
     /* ── Sites web — prix fixes, sans « à partir de » ── */

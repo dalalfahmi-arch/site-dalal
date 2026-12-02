@@ -71,12 +71,8 @@
     box.appendChild(d); qui.hidden = false;
   }
 
-  var pilote = $('[data-pilote-modalites]'), p = CFG.pilote;
-  if (pilote && p && (p.avantage || p.places)) {
-    pilote.textContent = [p.places ? 'Places proposées : ' + p.places + '.' : '', p.avantage].join(' ').trim();
-    pilote.hidden = false;
-  }
-
+  var section = $('[data-preuves-clients]');
+  var bloc = $('[data-pilote]'), p = CFG.pilote;
   var tem = $('[data-temoignages]');
   var liste = (window.NEYBRAS_TEMOIGNAGES || []).filter(function (t) { return t.autorisation === true && t.texte && t.nom; });
   if (tem && liste.length) {
@@ -87,7 +83,14 @@
       f.appendChild(el('figcaption', [t.nom, t.fonction, t.cabinet, t.ville, t.date].filter(Boolean).join(' · ')));
       tem.appendChild(f);
     });
-    tem.hidden = false;
-    var bloc = $('[data-pilote]'); if (bloc) { bloc.hidden = true; }
+    tem.hidden = false; section.hidden = false;
+  } else if (bloc && p && p.actif === true && p.phrase) {
+    $('[data-pilote-phrase]', bloc).textContent = p.phrase;
+    var modalites = $('[data-pilote-modalites]', bloc);
+    if (p.avantage || p.places) {
+      modalites.textContent = [p.places ? 'Places proposées : ' + p.places + '.' : '', p.avantage].join(' ').trim();
+      modalites.hidden = false;
+    }
+    bloc.hidden = false; section.hidden = false;
   }
 })();

@@ -373,3 +373,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .hero--simple .hero__title { font-size: 2.1rem; }
   .hero--simple .hero__lead { font-size: 1rem; line-height: 1.55; }
 }
+
+.apres-ligne { margin: 1.2rem auto 0; text-align: center; font-size: 1rem; }
+.apres-ligne a { text-decoration: underline; text-underline-offset: 3px; }
+.section--nuit .apres-ligne, .section--nuit .apres-ligne a, .section--nuit .apres-ligne strong { color: #F3F2ED; }
+.etiquette-fictif { display: inline-block; margin-bottom: .6rem; padding: .35rem .7rem; border: 1px solid currentColor; border-radius: 4px; font-size: .85rem; font-weight: 600; color: #0B131D; background: #fff; }
+.lien-budget { margin-top: .9rem; font-size: .95rem; }
+.lien-budget a { text-decoration: underline; text-underline-offset: 3px; }
