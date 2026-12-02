@@ -291,3 +291,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 @media (max-width: 600px) { .compare-offres--seul .compare tbody th { min-width: 122px; max-width: 122px; } }
 /* Mobile : la bulle WhatsApp s'efface quand le tableau est à l'écran */
 @media (max-width: 767px) { body.tableau-en-vue .wa-float { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+/* Même tableau sur un fond de section sombre (accueil, sites web) */
+.section--nuit .compare-offres--seul .compare { border-color: rgba(177,163,134,0.5); }
+.section--nuit .compare-offres--seul .compare .btn--bordeaux { background: #0B131D; color: #F3F2ED; }
+.section--nuit .compare-offres--seul .compare tr > :nth-child(4) .btn--bordeaux { background: #F3F2ED; color: #0B131D; }
