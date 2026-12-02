@@ -272,3 +272,22 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .contact a.contact__wa:hover { color: #fff; }
 /* Listes « page : contenu » : intitulé sur sa propre ligne */
 .checklist li > strong:first-child, .pillar li > strong:first-child { display: block; }
+
+/* --- /offres : le tableau comparatif seul -------------------------------- */
+.compare-offres--seul { margin-top: 0; }
+.compare-offres--seul .compare tr > :nth-child(4) { background: #0B131D; color: #F3F2ED; }
+.compare-offres--seul .compare tr > :nth-child(4) :is(.compare__name, .price__main, .price__alt) { color: #F3F2ED; }
+.compare-offres--seul .compare tr > :nth-child(4) .btn { background: #F3F2ED; color: #0B131D; }
+.compare-offres--seul .compare thead .is-featured { box-shadow: inset 0 3px 0 #6B5E42; }
+.compare-offres--seul .compare :is(tbody, tfoot) :is(th, td) { border-top: 1px solid rgba(11,19,29,0.10); }
+.compare-offres--seul .compare tr > td:nth-child(4) { border-top-color: rgba(243,242,237,0.14); }
+/* Les intitulés de ligne restent visibles pendant le défilement */
+.compare-offres--seul .compare { overflow: clip; }
+.compare-offres--seul .compare__detail { display: block; margin-top: .7rem; font-size: .85rem; color: #6B5E42; text-decoration: underline; text-underline-offset: 3px; }
+.compare-offres--seul .compare tr > :nth-child(4) .compare__detail { color: #D4C4B4; }
+
+/* Colonne des intitulés figée : fond opaque, au-dessus des autres cellules */
+.compare-offres--seul .compare tr > :first-child { position: sticky; left: 0; z-index: 3; background: #FFFFFF; box-shadow: 1px 0 0 rgba(11,19,29,0.10); }
+@media (max-width: 600px) { .compare-offres--seul .compare tbody th { min-width: 122px; max-width: 122px; } }
+/* Mobile : la bulle WhatsApp s'efface quand le tableau est à l'écran */
+@media (max-width: 767px) { body.tableau-en-vue .wa-float { opacity: 0; visibility: hidden; pointer-events: none; } }

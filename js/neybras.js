@@ -196,3 +196,12 @@
     if (mq.addEventListener) { mq.addEventListener('change', apply); } else if (mq.addListener) { mq.addListener(apply); }
   });
 })();
+
+/* /offres : signale que le tableau comparatif est à l'écran (la bulle WhatsApp s'efface sur mobile) */
+(function () {
+  var t = document.querySelector('.compare-offres--seul');
+  if (!t || !('IntersectionObserver' in window)) { return; }
+  new IntersectionObserver(function (e) {
+    document.body.classList.toggle('tableau-en-vue', e[e.length - 1].isIntersecting);
+  }).observe(t);
+})();
