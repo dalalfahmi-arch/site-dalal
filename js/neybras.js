@@ -1,4 +1,32 @@
 /* Neybras — interactions (vanilla, sans dépendance) */
+/* Bouton principal : lien de réservation s'il est renseigné (sinon WhatsApp, déjà dans la page) ;
+   barre fixe sur mobile. */
+(function () {
+  'use strict';
+  var url = (window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.booking && window.NEYBRAS_CONFIG.booking.url) || '';
+  var wa = document.querySelector('.wa-float');
+  if (wa && !document.querySelector('form[data-brief]')) {
+    var bar = document.createElement('div');
+    bar.className = 'barre-mobile';
+    var a = document.createElement('a');
+    a.className = 'btn btn--bordeaux'; a.textContent = 'Réserver 30 min';
+    a.href = wa.href; a.target = '_blank'; a.rel = 'noopener';
+    a.setAttribute('data-booking', ''); a.setAttribute('data-cta', 'barre-reserver');
+    var w = document.createElement('a');
+    w.className = 'barre-mobile__wa'; w.href = wa.href; w.target = '_blank'; w.rel = 'noopener';
+    w.setAttribute('aria-label', 'Écrire sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
+    w.innerHTML = wa.innerHTML;
+    bar.appendChild(a); bar.appendChild(w);
+    document.body.appendChild(bar);
+    document.body.classList.add('a-barre');
+  }
+  if (/^https:\/\//.test(url)) {
+    document.querySelectorAll('[data-booking]').forEach(function (el) {
+      el.href = url; el.setAttribute('data-reservation', '');
+    });
+  }
+})();
+
 (function () {
   'use strict';
 
@@ -75,17 +103,29 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
-  /* Hooks de conversion : chaque CTA [data-cta] pousse un event GA4 (si gtag présent) */
-  document.querySelectorAll('[data-cta]').forEach(function (el) {
-    el.addEventListener('click', function () {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'cta_click', {
-          cta_id: el.getAttribute('data-cta'),
-          link_url: el.getAttribute('href') || ''
-        });
-      }
-    });
+  /* Mesure : chaque élément [data-cta] envoie un événement GA4 (si gtag présent) */
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-cta]');
+    if (!el || typeof window.gtag !== 'function') { return; }
+    var href = el.getAttribute('href') || '';
+    window.gtag('event', 'cta_click', { cta_id: el.getAttribute('data-cta'), link_url: href });
+    if (el.hasAttribute('data-booking')) { window.gtag('event', 'cta_principal'); }
+    if (el.hasAttribute('data-reservation')) { window.gtag('event', 'reservation_clic'); }
+    if (href.indexOf('wa.me') !== -1) { window.gtag('event', 'whatsapp_clic'); }
   });
+
+  /* Brief : le champ unique « WhatsApp ou e-mail » alimente l'adresse de réponse */
+  if (form) {
+    form.addEventListener('submit', function () {
+      var contact = form.querySelector('[name="contact"]'), email = form.querySelector('[name="email"]');
+      if (contact && email) {
+        var v = contact.value.trim();
+        email.value = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? v : '';
+        email.disabled = !email.value;
+      }
+      if (typeof window.gtag === 'function') { window.gtag('event', 'brief_envoye'); }
+    });
+  }
 })();
 
 /* Menu déroulant « Ils nous font confiance » : clic, clavier (Échap) et clic extérieur */
