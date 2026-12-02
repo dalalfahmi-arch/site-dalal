@@ -117,9 +117,9 @@
           <label for="offre">Offre visée <span aria-hidden="true">*</span></label>
           <select id="offre" name="offre" required>
             <option value="">Sélectionnez</option>
-            <option value="Site Essentiel" data-key="essentiel">Site Essentiel (5 500 DH)</option>
-            <option value="Site Vitrine" data-key="vitrine">Site Vitrine (11 500 DH)</option>
-            <option value="Site Autorité" data-key="autorite">Site Autorité (19 500 DH)</option>
+            <option value="Site Essentiel" data-key="essentiel">Site Essentiel (5 500 DH TTC)</option>
+            <option value="Site Vitrine" data-key="vitrine">Site Vitrine (11 500 DH TTC)</option>
+            <option value="Site Autorité" data-key="autorite">Site Autorité (19 500 DH TTC)</option>
             <option value="Sérénité Numérique" data-key="serenite">Sérénité Numérique (Maintenance)</option>
             <option value="Je ne sais pas encore" data-key="indecis">Je ne sais pas encore</option>
           </select>
@@ -160,6 +160,10 @@
       <label class="consent" for="consent">
         <input type="checkbox" id="consent" name="consentement" value="oui" required>
         <span>J'accepte que ces informations soient utilisées pour répondre à ma demande, conformément aux <a href="/mentions-legales">mentions légales</a>.</span>
+      </label>
+      <label class="consent" for="acceptation_cgv">
+        <input type="checkbox" id="acceptation_cgv" name="acceptation_cgv" value="oui" required>
+        <span>J'ai lu et j'accepte les <a href="/cgv" target="_blank" rel="noopener">Conditions Générales de Vente</a> de Neybras</span>
       </label>
       <button type="submit" class="btn btn--bordeaux btn--block" data-cta="brief-submit">Envoyer le brief</button>
       <p class="form-note-sites">Les champs marqués d'un astérisque sont obligatoires. Vous préférez écrire ? <a href="mailto:dalal.fahmi@neybras.com">dalal.fahmi@neybras.com</a> ou <a href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%20une%20d%C3%A9monstration%20de%2030%20minutes." target="_blank" rel="noopener">WhatsApp</a>.</p>
@@ -204,7 +208,7 @@
     </div>
     <div class="footer-bottom">
       <p>© <span id="year"></span> Neybras, Casablanca, Maroc.</p>
-      <div><a href="/mentions-legales">Mentions légales</a></div>
+      <div><a href="/mentions-legales">Mentions légales</a> · <a href="/cgv">Conditions Générales de Vente (CGV)</a></div>
     </div>
   </div>
 </footer>
