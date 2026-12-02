@@ -11,7 +11,7 @@ window.NEYBRAS_CONFIG = {
   /* Ordre d'affichage : DH d'abord, puis F CFA (XOF/XAF). */
   currencies: [
     { key: 'mad', label: 'DH TTC',    iso: 'MAD' },
-    { key: 'xof', label: 'F CFA TTC', iso: 'XOF' }
+    { key: 'xof', label: 'F CFA TTC', iso: 'XOF' }
   ],
 
   offers: {
@@ -19,32 +19,32 @@ window.NEYBRAS_CONFIG = {
     essentiel: {
       name: 'Site Essentiel',
       price: { mad: 5500, xof: 350000 },
-      deliveryLine: 'Livraison : 7 jours ouvrés à compter de la réception de l\'acompte et de la remise complète de vos éléments.',
+      deliveryLine: 'Livraison : 7 jours ouvrés à compter de la réception de l’acompte et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en deux fois',
       payments: [
-        { label: 'à la commande', pct: 50 },
+        { label: 'à la commande (acompte)', pct: 50 },
         { label: 'à la livraison', pct: 50 }
       ],
-      microcopy: 'Offre Site Essentiel : {total}. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.'
+      microcopy: 'Offre Site Essentiel : {total}. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.'
     },
     vitrine: {
       name: 'Site Vitrine',
       price: { mad: 11500, xof: 750000 },
       /* Option bilingue : une langue supplémentaire parmi FR, EN, AR (le Site Autorité en inclut deux). Trilingue sur devis. */
       multilingue: { mad: 2500, xof: 160000 },
-      deliveryLine: 'Livraison : 15 jours ouvrés à compter de la réception de l\'acompte, de la tenue de l\'entretien éditorial et de la remise complète de vos éléments.',
+      deliveryLine: 'Livraison : 15 jours ouvrés à compter de la réception de l’acompte, de la tenue de l’entretien éditorial et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
         { label: 'à la commande', pct: 40 },
         { label: 'à la validation de la maquette', pct: 30 },
         { label: 'à la mise en ligne', pct: 30 }
       ],
-      microcopy: 'Offre Site Vitrine : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
+      microcopy: 'Offre Site Vitrine : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
     },
     autorite: {
       name: 'Site Autorité',
       price: { mad: 19500, xof: 1250000 },
-      deliveryLine: 'Livraison : 3 à 4 semaines à compter de la réception de l\'acompte, de la tenue de l\'entretien éditorial et de la remise complète de vos éléments.',
+      deliveryLine: 'Livraison : 3 à 4 semaines à compter de la réception de l’acompte, de l’entretien éditorial et des éléments complets.',
       paymentTitle: 'Paiement étalé sur 3 ou 4 échéances',
       steps: [
         { label: 'selon le calendrier de production', line: 'Selon le calendrier de production.' }
