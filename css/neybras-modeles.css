@@ -133,3 +133,6 @@
 .modeles #modele-02 { background: var(--creme); }
 .modeles .m-full { background: var(--ivoire); }
 .modeles #modele-02 .m-full { background: var(--blanc); }
+
+/* Séparateurs visibles entre les entrées des menus de maquette */
+.m-site__nav span + span::before { content: '·'; margin-right: .9rem; opacity: .6; }

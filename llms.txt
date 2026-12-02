@@ -1,14 +1,14 @@
 # Neybras
 
-> Neybras conçoit les sites web des cabinets d'avocats et des acteurs du droit qui veulent transformer leur expertise en autorité visible. Plateformes web premium, sobres, sécurisées et respectueuses des usages déontologiques de la profession. Neybras est adossé à Neybras Magazine et propose, en complément, du conseil éditorial.
+> Neybras conçoit les sites web des cabinets d'avocats et des acteurs du droit qui veulent transformer leur expertise en autorité visible. Plateformes web sobres, sécurisées et respectueuses des usages déontologiques de la profession. Neybras est adossé à Neybras Magazine et propose, en complément, du conseil éditorial.
 
-## Offres de sites web (prix fixes, en DH puis en F CFA)
+## Offres de sites web (prix forfaitaires, en DH puis en F CFA)
 
 - Site Essentiel : 5 500 DH TTC / 350 000 F CFA TTC. Une seule page défilante en 4 sections (présentation, domaines d'intervention, parcours, contact), monolingue (français, anglais ou arabe). Textes et photo fournis par le cabinet. Liens vers les comptes existants. Indexation technique de base, sans stratégie SEO. Nom de domaine et hébergement non inclus. Livraison : 7 jours ouvrés à compter de la réception de l'acompte et de la remise complète de vos éléments. Inclut 2 séries de modifications mineures avant mise en ligne. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.
 - Site Vitrine : 11 500 DH TTC / 750 000 F CFA TTC. Site multi-pages (jusqu'à 5 pages), structuration éditoriale incluse à partir des éléments fournis par le cabinet (entretien de 45 minutes avec un rédacteur juridique de Neybras), textes de la seconde langue fournis par le cabinet, référencement local, fiche Google Business Profile. Monolingue par défaut ; une langue supplémentaire : 2 500 DH TTC / 160 000 F CFA TTC ; trilingue sur devis. Photos fournies par le cabinet ; nom de domaine et hébergement non inclus. Livraison : 15 jours ouvrés à compter de la réception de l'acompte, de la tenue de l'entretien éditorial et de la remise complète de vos éléments. Inclut 2 séries de modifications mineures avant mise en ligne. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.
-- Site Autorité : 19 500 DH TTC / 1 250 000 F CFA TTC. Architecture complète sur mesure (jusqu'à 10 pages), fiches par associé, pages par pôle d'expertise, bilingue inclus (deux langues au choix parmi français, anglais ou arabe, textes traduits fournis par le cabinet ; 3ᵉ langue sur devis), nom de domaine et hébergement non inclus, espace publications et actualités, prise de rendez-vous automatisée, bonus Neybras Magazine. Livraison : 3 à 4 semaines à compter de la réception de l'acompte, de la tenue de l'entretien éditorial et de la remise complète de vos éléments. Inclut 2 séries de modifications mineures avant mise en ligne. Paiement étalé sur 3 ou 4 échéances selon le calendrier de production.
-- Sérénité Numérique (abonnement de maintenance, optionnel), trois formules : Sérénité Essentielle 750 DH TTC / 45 000 F CFA TTC par mois (hébergement sécurisé et SSL, sauvegardes, mises à jour de sécurité, support prioritaire, 1 h de modifications) ; Sérénité Autorité 1 500 DH TTC / 90 000 F CFA TTC par mois (en plus : monitoring, 2 h de modifications, 1 contenu par mois, reporting trimestriel) ; Autorité & Visibilité 3 500 DH TTC / 210 000 F CFA TTC par mois (en plus : 2 contenus par mois, référencement, veille, LinkedIn, reporting mensuel).
-- Forfait annuel Clé en Main : 1 200 DH TTC / 76 000 F CFA TTC par an, requis si le cabinet ne dispose pas de son propre hébergement ni de son nom de domaine. Les abonnés Sérénité Numérique en sont dispensés pendant l'abonnement : hébergement, nom de domaine et adresses courriel sont inclus.
+- Site Autorité : 19 500 DH TTC / 1 250 000 F CFA TTC. Architecture complète sur mesure (jusqu'à 10 pages), fiches par associé, pages par pôle d'expertise, bilingue inclus (deux langues au choix parmi français, anglais ou arabe, textes traduits fournis par le cabinet ; 3ᵉ langue sur devis), nom de domaine et hébergement non inclus, espace publications et actualités, prise de rendez-vous automatisée, publication partenaire incluse dans Neybras Magazine. Livraison : 3 à 4 semaines à compter de la réception de l'acompte, de l'entretien éditorial et des éléments complets. Inclut 2 séries de modifications mineures avant mise en ligne. Paiement étalé sur 3 ou 4 échéances selon le calendrier de production.
+- Sérénité Numérique (abonnement de maintenance, optionnel), trois formules : Sérénité Essentielle 750 DH TTC / 45 000 F CFA TTC par mois (hébergement sécurisé et SSL, sauvegardes, mises à jour de sécurité, assistance, 1 h de modifications) ; Sérénité Autorité 1 500 DH TTC / 90 000 F CFA TTC par mois (en plus  : surveillance de la disponibilité, 2 h de modifications, 1 contenu par mois, rapport trimestriel) ; Autorité & Visibilité 3 500 DH TTC / 210 000 F CFA TTC par mois (en plus : 2 contenus par mois, référencement, veille, 2 posts LinkedIn par mois sans prospection, rapport mensuel).
+- Forfait annuel clé en main : 1 200 DH TTC / 76 000 F CFA TTC par an, requis si le cabinet ne dispose pas de son propre hébergement ni de son nom de domaine. Les abonnés Sérénité Numérique en sont dispensés pendant l'abonnement : hébergement, nom de domaine et adresses courriel sont inclus.
 
 ## Conseil éditorial (offre complémentaire, tarifs « à partir de »)
 
@@ -31,19 +31,20 @@ Information et expertise, jamais démarchage ni promesse de résultat. Le client
 - [Sérénité Numérique](https://neybras.com/serenite-numerique)
 - [Aperçus](https://neybras.com/apercus): maquettes de démonstration de cabinets fictifs
 - [Conditions Générales de Vente](https://neybras.com/cgv): périmètre, délais, paiement, propriété, droit applicable
+- [Politique de confidentialité](https://neybras.com/politique-de-confidentialite)
 - [Questions fréquentes](https://neybras.com/faq)
-- [Brief de projet](https://neybras.com/brief-projet): brief et demande de devis
+- [Demande de projet](https://neybras.com/brief-projet): projet et devis
 - [Contact](https://neybras.com/contact)
 - [Cabinets invisibles](https://neybras.com/regards/cabinets-invisibles): article
 - [Plan du site](https://neybras.com/sitemap.xml)
 
 ## Liens
 
-- [Neybras Magazine](https://neybras-magazine.com/)
-- [Neybras Family](https://neybras-family.com/)
+- [Neybras Magazine](https://www.neybras-magazine.com/)
+- [Neybras Family](https://www.neybras-family.com/)
 
 ## Contact
 
 - Démonstration de 30 minutes, sans engagement, réponse sous 24 h
-- WhatsApp : https://wa.me/212695199559
+- [WhatsApp](https://wa.me/212695199559)
 - Casablanca, Maroc

@@ -33,7 +33,7 @@
       .map(function (c) { return money(o.price[c.key], c) + per(o); }).join(' / ');
     return (o.from ? '<span class="price__from">À partir de</span>' : '') +
       '<span class="price__main">' + mad(o.price.mad) + per(o) + '</span>' +
-      (alt ? '<span class="price__alt">' + alt + '</span>' : '');
+      (alt ? '<span class="sr-only"> · </span><span class="price__alt">' + alt + '</span>' : '');
   }
 
   function priceInline(key) {
@@ -43,7 +43,7 @@
   function payCompact(key) {
     var o = CFG.offers[key];
     if (o.payments) {
-      var parts = o.payments.map(function (p) { return p.pct + ' % ' + p.label; });
+      var parts = o.payments.map(function (p) { return p.pct + '\u00A0% ' + p.label; });
       var last = parts.pop();
       return o.paymentTitle + ' : ' + (parts.length > 1 ? parts.join(', ') + ', ' + last : parts[0] + ' et ' + last) + '.';
     }
@@ -56,7 +56,7 @@
   function payBlock(key) {
     var o = CFG.offers[key];
     var lines = o.payments
-      ? o.payments.map(function (p) { return p.pct + ' % ' + p.label; })
+      ? o.payments.map(function (p) { return p.pct + '\u00A0% ' + p.label; })
       : (o.steps || []).map(function (s) { return s.line; });
     return '<strong class="pay__title">' + o.paymentTitle + '</strong>' +
       lines.map(function (l) { return '<span class="pay__line">' + l + '</span>'; }).join('');

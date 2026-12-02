@@ -15,6 +15,12 @@
     }
     var typ = form.querySelector('[name="type_de_demande"]');
     if (typ && demande === 'devis') { typ.value = 'Demande de devis'; }
+    var kind = document.querySelector('[data-form-kind]');
+    if (kind && typ) {
+      var showKind = function () { kind.textContent = typ.value; };
+      typ.addEventListener('change', showKind);
+      showKind();
+    }
   }
   /* (le rendu des prix est dans js/prices.js) */
 
