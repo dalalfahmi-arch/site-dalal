@@ -42,7 +42,7 @@ window.NEYBRAS_CONFIG = {
      Pour l'afficher : actif: true, et phrase = l'une des deux, selon le cas réel :
      - aucun client référencé : 'Neybras cherche ses premiers cabinets partenaires.'
      - déjà des clients : 'Nous ouvrons quelques places pour de nouveaux cabinets partenaires.' */
-  pilote: { actif: false, phrase: '', avantage: '', places: null },
+  pilote: { actif: true, phrase: 'Neybras cherche ses premiers cabinets partenaires.', avantage: '', places: null },
 
   offers: {
     /* ── Sites web — prix fixes, sans « à partir de » ── */
