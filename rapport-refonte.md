@@ -1,9 +1,8 @@
 # Refonte de conversion neybras.com : rapport (2 décembre 2026, troisième passage)
 
-## État, à lire d'abord
-- **La refonte est déjà en ligne** : PR 17 fusionnée le 2 décembre, à votre demande (« publie le site »).
-- Ce troisième passage ajoute des corrections sur `feat/refonte-conversion`, dans une **PR en brouillon**. Elles ne sont **pas** en ligne.
-- **Programme pilote :** il reste affiché, comme en ligne, après votre décision sur la PR 18.
+## État
+- La PR 17 puis la PR 18 sont **fusionnées et en ligne** (2 décembre 2026).
+- Le programme pilote était affiché à la publication de la PR 18.
 
 ## 1. Lighthouse mobile
 ### En ligne, même outil que la référence (PageSpeed Insights, état publié par la PR 17)
@@ -16,7 +15,7 @@
 
 Aucune mesure PageSpeed « avant » n'existe pour Offres et Site Vitrine.
 
-### En local (état de la PR en brouillon)
+### En local (état de la PR 18)
 | Page | Version | Performance | Accessibilité | Bonnes pratiques | SEO |
 |---|---|---|---|---|---|
 | Accueil | avant | 92 | 96 | 100 | 100 |
