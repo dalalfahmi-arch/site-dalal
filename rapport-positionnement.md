@@ -7,6 +7,7 @@ Branche `feat/positionnement`, créée depuis `main`. PR en brouillon : rien n'e
 - **« Votre interlocutrice ».** Le bloc ne nomme personne, mais les mentions légales nomment la directrice de la publication : le rapprochement est possible.
 - **Objectif d'allègement.** Il est atteint en comptant le texte replié, pas sur le seul texte visible à l'ouverture (voir les chiffres).
 - **Programme pilote** désactivé. Sans témoignage, la section disparaît.
+- **Faute corrigée.** « Réservez une échange » (description de la page Contact, en ligne depuis la PR 18, introduite par moi) devient « un échange ».
 
 ## Textes modifiés (avant / après)
 | Où | Avant | Après |
