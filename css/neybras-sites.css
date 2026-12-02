@@ -365,3 +365,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .barre-mobile__wa { display: flex; align-items: center; justify-content: center; width: 52px; border-radius: 8px; border: 1px solid #0B131D; color: #0B131D; }
   .barre-mobile__wa svg { width: 24px; height: 24px; }
 }
+
+/* Accueil mobile : le bouton principal tient dans le premier écran */
+.hero.hero--simple { min-height: 0; }
+@media (max-width: 600px) {
+  .hero.hero--simple { padding-top: 6.2rem; }
+  .hero--simple .hero__title { font-size: 2.1rem; }
+  .hero--simple .hero__lead { font-size: 1rem; line-height: 1.55; }
+}
