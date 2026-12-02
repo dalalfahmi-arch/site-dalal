@@ -329,8 +329,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .glossaire span { display: block; font-size: .88rem; margin: .3rem 0; }
 
 .budget { margin-top: 2.4rem; }
-.budget__totaux { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.4rem; }
-.budget__totaux strong { display: block; font-family: var(--font-titre); font-weight: 500; font-size: 1.45rem; }
+.budget__ligne { text-align: center; margin: 0 0 1.4rem; }
 .calc { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
 .calc[hidden], [data-packs][hidden], [data-temoignages][hidden], [data-pilote][hidden], [data-qui][hidden] { display: none; }
 .calc fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
@@ -348,7 +347,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 @media (max-width: 900px) {
   .etapes { grid-template-columns: 1fr 1fr; }
-  .deux-col, .calc, .budget__totaux { grid-template-columns: 1fr; }
+  .deux-col, .calc { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .exemples__grid { gap: .55rem; }

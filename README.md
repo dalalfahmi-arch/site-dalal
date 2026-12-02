@@ -23,7 +23,7 @@ Avant activation : mentionner le service choisi dans la politique de confidentia
 
 ## Autres réglages (`js/config.js`)
 
-Prix, packs, photographe, « Qui vous répond » et programme pilote. Une valeur vide ou désactivée masque l'élément.
+Prix, packs, photographe, « Votre interlocutrice », liens de Neybras Magazine et programme pilote. Une valeur vide ou désactivée masque l'élément.
 Les témoignages sont dans `js/temoignages.js` et ne s'affichent qu'avec `autorisation: true`.
 
-Certains montants sont aussi écrits en dur dans le HTML (totaux et FAQ de l'accueil) : les changer en même temps.
+Certains montants sont aussi écrits en dur dans le HTML (totaux de l'accueil) : les changer en même temps.
