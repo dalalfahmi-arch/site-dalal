@@ -17,8 +17,8 @@ window.NEYBRAS_CONFIG = {
   /* ── Refonte de conversion ──────────────────────────────────────────
      Une valeur vide masque l'élément correspondant sur le site. */
 
-  /* Lien de prise de rendez-vous en ligne (https://…). Vide : les boutons ouvrent WhatsApp. */
-  booking: { url: '' },
+  /* Page de prise de rendez-vous (https://…). Vide : les boutons ouvrent WhatsApp. */
+  booking: { url: 'https://neybras.com/rendez-vous.html' },
 
   /* Forfait annuel nom de domaine + hébergement (déjà publié sur /offres). */
   hebergement: { mad: 1200, xof: 76000 },
@@ -75,11 +75,13 @@ window.NEYBRAS_CONFIG = {
       name: 'Site Autorité',
       price: { mad: 19500, xof: 1250000 },
       deliveryLine: 'Livraison : 3 à 4 semaines à compter de la réception de l’acompte, de l’entretien éditorial et des éléments complets.',
-      paymentTitle: 'Paiement étalé sur 3 ou 4 échéances',
-      steps: [
-        { label: 'selon le calendrier de production', line: 'Selon le calendrier de production.' }
+      paymentTitle: 'Paiement en trois fois',
+      payments: [
+        { label: 'à la commande', pct: 40 },
+        { label: 'à la validation de la maquette', pct: 30 },
+        { label: 'à la mise en ligne', pct: 30 }
       ],
-      microcopy: 'Échéancier détaillé communiqué dans la proposition.'
+      microcopy: 'Offre Site Autorité : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
     },
     /* Sérénité Numérique : abonnement en trois formules. La clé « serenite » sert aux
        cartes d'aperçu (prix d'entrée) ; les trois autres alimentent la page dédiée. */

@@ -5,7 +5,7 @@
   'use strict';
   var url = (window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.booking && window.NEYBRAS_CONFIG.booking.url) || '';
   var wa = document.querySelector('.wa-float');
-  if (wa && !document.querySelector('form[data-brief]')) {
+  if (wa && !document.querySelector('form[data-brief], form[data-rdv]')) {
     var bar = document.createElement('div');
     bar.className = 'barre-mobile';
     var a = document.createElement('a');
@@ -14,17 +14,25 @@
     a.setAttribute('data-booking', ''); a.setAttribute('data-cta', 'barre-reserver');
     var w = document.createElement('a');
     w.className = 'barre-mobile__wa'; w.href = wa.href; w.target = '_blank'; w.rel = 'noopener';
-    w.setAttribute('aria-label', 'Écrire sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
+    w.setAttribute('aria-label', 'Échanger 30 minutes sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
     w.innerHTML = wa.innerHTML;
     bar.appendChild(a); bar.appendChild(w);
     document.body.appendChild(bar);
     document.body.classList.add('a-barre');
   }
   if (/^https:\/\//.test(url)) {
+    /* Page du site : chemin relatif (aperçus et local compris), dans le même onglet. */
+    var site = ((window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.site) || '') + '/';
+    var interne = url.indexOf(site) === 0;
+    var cible = interne ? url.slice(site.length - 1) : url;
     document.querySelectorAll('[data-booking]').forEach(function (el) {
-      el.href = url; el.setAttribute('data-reservation', '');
+      el.setAttribute('href', cible); el.setAttribute('data-reservation', '');
+      if (interne) { el.removeAttribute('target'); el.removeAttribute('rel'); }
     });
   }
+  /* Demande de rendez-vous : pas de créneau dans le passé */
+  var aujourdhui = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  document.querySelectorAll('form[data-rdv] input[type="date"]').forEach(function (el) { el.min = aujourdhui; });
 })();
 
 (function () {
@@ -126,6 +134,42 @@
       if (typeof window.gtag === 'function') { window.gtag('event', 'brief_envoye'); }
     });
   }
+})();
+
+/* Formulaires (brief et rendez-vous) : envoi sans quitter le site, puis /merci.html.
+   La redirection « _next » de Formspree est réservée aux offres payantes.
+   Sans JavaScript ou sans fetch, l'envoi classique reste en place. */
+(function () {
+  'use strict';
+  if (!window.fetch || !window.FormData) { return; }
+  var wa = 'https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes.';
+  document.querySelectorAll('form[data-brief], form[data-rdv]').forEach(function (form) {
+    var bouton = form.querySelector('button[type="submit"]');
+    if (!bouton) { return; }
+    var erreur = document.createElement('p');
+    erreur.className = 'form-note-sites'; erreur.setAttribute('role', 'alert'); erreur.hidden = true;
+    var lien = document.createElement('a');
+    lien.href = wa; lien.target = '_blank'; lien.rel = 'noopener';
+    lien.setAttribute('data-cta', 'formulaire-erreur-whatsapp'); lien.textContent = 'WhatsApp';
+    erreur.appendChild(document.createTextNode('L’envoi n’a pas abouti. Réessayez ou écrivez-nous sur '));
+    erreur.appendChild(lien); erreur.appendChild(document.createTextNode('.'));
+    bouton.parentNode.insertBefore(erreur, bouton.nextSibling);
+
+    /* Ajouté après le préremplissage de l'adresse de réponse du brief : FormData la reprend. */
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (bouton.disabled) { return; }
+      bouton.disabled = true; erreur.hidden = true;
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) { throw new Error(String(r.status)); }
+          window.location.assign('/merci.html');
+        })
+        .catch(function () { bouton.disabled = false; erreur.hidden = false; });
+    });
+    /* Retour arrière depuis la page de remerciement : le bouton redevient actif. */
+    window.addEventListener('pageshow', function () { bouton.disabled = false; });
+  });
 })();
 
 /* Menu déroulant « Ils nous font confiance » : clic, clavier (Échap) et clic extérieur */
