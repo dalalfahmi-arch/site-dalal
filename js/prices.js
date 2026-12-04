@@ -9,6 +9,7 @@
      data-pay="cle"        modalités sur une ligne
      data-pay-block="cle"  modalités en bloc : titre puis une ligne par versement ou jalon
      data-text="cle.champ" libellé de la config (ex. microcopy), jeton {total}
+     data-xof="cle"          prix en F CFA seul
      data-money="cle.chemin" montant en DH (ex. vitrine.payments.0) */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) { module.exports = factory; }
@@ -87,6 +88,10 @@
     });
     document.querySelectorAll('[data-price-inline]').forEach(function (el) {
       if (CFG.offers[el.getAttribute('data-price-inline')]) { el.textContent = priceInline(el.getAttribute('data-price-inline')); }
+    });
+    document.querySelectorAll('[data-xof]').forEach(function (el) {
+      var o = CFG.offers[el.getAttribute('data-xof')];
+      if (o && o.price.xof) { el.textContent = money(o.price.xof, cur[1]); }
     });
     document.querySelectorAll('[data-pay]').forEach(function (el) {
       if (CFG.offers[el.getAttribute('data-pay')]) { el.textContent = payCompact(el.getAttribute('data-pay')); }
