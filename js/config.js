@@ -17,8 +17,8 @@ window.NEYBRAS_CONFIG = {
   /* ── Refonte de conversion ──────────────────────────────────────────
      Une valeur vide masque l'élément correspondant sur le site. */
 
-  /* Lien de prise de rendez-vous en ligne (https://…). Vide : les boutons ouvrent WhatsApp. */
-  booking: { url: '' },
+  /* Page de prise de rendez-vous (https://…). Vide : les boutons ouvrent WhatsApp. */
+  booking: { url: 'https://neybras.com/rendez-vous.html' },
 
   /* Forfait annuel nom de domaine + hébergement (déjà publié sur /offres). */
   hebergement: { mad: 1200, xof: 76000 },

@@ -5,7 +5,7 @@
   'use strict';
   var url = (window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.booking && window.NEYBRAS_CONFIG.booking.url) || '';
   var wa = document.querySelector('.wa-float');
-  if (wa && !document.querySelector('form[data-brief]')) {
+  if (wa && !document.querySelector('form[data-brief], form[data-rdv]')) {
     var bar = document.createElement('div');
     bar.className = 'barre-mobile';
     var a = document.createElement('a');
@@ -14,17 +14,25 @@
     a.setAttribute('data-booking', ''); a.setAttribute('data-cta', 'barre-reserver');
     var w = document.createElement('a');
     w.className = 'barre-mobile__wa'; w.href = wa.href; w.target = '_blank'; w.rel = 'noopener';
-    w.setAttribute('aria-label', 'Écrire sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
+    w.setAttribute('aria-label', 'Échanger 30 minutes sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
     w.innerHTML = wa.innerHTML;
     bar.appendChild(a); bar.appendChild(w);
     document.body.appendChild(bar);
     document.body.classList.add('a-barre');
   }
   if (/^https:\/\//.test(url)) {
+    /* Page du site : chemin relatif (aperçus et local compris), dans le même onglet. */
+    var site = ((window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.site) || '') + '/';
+    var interne = url.indexOf(site) === 0;
+    var cible = interne ? url.slice(site.length - 1) : url;
     document.querySelectorAll('[data-booking]').forEach(function (el) {
-      el.href = url; el.setAttribute('data-reservation', '');
+      el.setAttribute('href', cible); el.setAttribute('data-reservation', '');
+      if (interne) { el.removeAttribute('target'); el.removeAttribute('rel'); }
     });
   }
+  /* Demande de rendez-vous : pas de créneau dans le passé */
+  var aujourdhui = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  document.querySelectorAll('form[data-rdv] input[type="date"]').forEach(function (el) { el.min = aujourdhui; });
 })();
 
 (function () {

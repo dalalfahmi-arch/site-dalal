@@ -10,16 +10,9 @@ Le site n'a pas de variables d'environnement : la valeur se trouve dans `js/conf
 booking: { url: '' },
 ```
 
-- **Vide** : tous les boutons « Réserver 30 minutes » ouvrent WhatsApp.
-- **Renseignée** : ils ouvrent la page de réservation. L'adresse doit commencer par `https://`.
-
-Pour la renseigner :
-1. Créer chez Cal.com ou Calendly un type d'événement de 30 minutes.
-2. Copier le lien public de cet événement.
-3. Le coller entre les guillemets de `booking.url`.
-4. Ouvrir le site et vérifier le bouton sur ordinateur et sur téléphone.
-
-Avant activation : mentionner le service choisi dans la politique de confidentialité.
+- **Valeur actuelle** : `https://neybras.com/rendez-vous.html`, le formulaire de demande de rendez-vous du site (envoi par Formspree). Une adresse du site s’ouvre dans le même onglet.
+- **Vide** : les boutons « Réserver 30 minutes » ouvrent WhatsApp.
+- **Autre service** : l’adresse doit commencer par `https://` et le service doit être mentionné dans la politique de confidentialité.
 
 ## Autres réglages (`js/config.js`)
 
