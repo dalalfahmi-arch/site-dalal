@@ -391,3 +391,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .page-hero:has(+ #rendez-vous) { padding-bottom: 1.5rem; }
 .page-hero:has(+ #rendez-vous) .hero__lead { margin-bottom: 0; }
 #rendez-vous.section { padding-top: 1.5rem; }
+
+/* Espaces verticaux resserrés sur tout le site */
+:root { --pad-section: clamp(2.25rem, 3.5vw, 3rem); }
+main > .hero:not(.hero--simple) { padding-block: clamp(2.25rem, 4vw, 3.25rem); }
+#offres.section { padding-block: var(--pad-section); }
+.contact.section { padding-bottom: var(--pad-section); }
+.section-head { margin-bottom: clamp(1.6rem, 3vw, 2.2rem); }
+#modeles-top { padding-top: clamp(2.25rem, 4vw, 3.25rem); padding-bottom: var(--pad-section); }
+main > .m-assurance { padding-block: var(--pad-section); }
