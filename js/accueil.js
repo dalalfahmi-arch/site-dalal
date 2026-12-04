@@ -12,9 +12,9 @@
   if (form) {
     var ouvert = false;
     var INFOS = {
-      essentiel: { fournir: 'Vos textes prêts à publier et vos photos.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
-      vitrine: { fournir: 'CV, plaquette, notes sur vos domaines, photos, et vos textes traduits pour une deuxième langue.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' },
-      autorite: { fournir: 'CV, plaquette, notes sur vos domaines, photos et vos textes traduits.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' }
+      essentiel: { fournir: 'Vos textes finalisés et vos photos.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
+      vitrine: { fournir: 'Vos textes finalisés et vos photos, et vos textes traduits pour une deuxième langue.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' },
+      autorite: { fournir: 'Vos textes finalisés, vos photos et vos textes traduits.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' }
     };
     var calcul = function () {
       var offre = form.elements.offre.value, cur = form.elements.devise.value;
