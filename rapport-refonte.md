@@ -49,10 +49,10 @@ Essais automatisés à 375 px. **Les envois ont été interceptés dans le navig
 | Page de confirmation | texte correct (ouverte directement) |
 | Version arabe / RTL | **sans objet : le site n'a aucune version arabe ni anglaise** |
 
-**Destination** : `POST https://formspree.io/f/mgoppdpg`. L'adresse qui reçoit le message est réglée dans le compte Formspree : **elle n'apparaît pas dans le code et je ne l'ai pas vérifiée**.
+**Destination** : `POST https://formspree.io/f/mwllyzln`. L'adresse qui reçoit le message est réglée dans le compte Formspree : **elle n'apparaît pas dans le code et je ne l'ai pas vérifiée**.
 
 **À faire de votre côté**
-1. Dans Formspree, formulaire `mgoppdpg` : vérifier l'adresse destinataire.
+1. Dans Formspree, formulaire `mwllyzln` : vérifier l'adresse destinataire.
 2. Sur l'aperçu, envoyer une demande « ESSAI » avec votre e-mail, puis une avec un numéro seul.
 3. Vérifier la réception (et les indésirables), le champ « répondre à », puis la redirection. `_next` pointe vers `https://neybras.com/merci`, donc vers la production même depuis l'aperçu. La redirection personnalisée peut dépendre de la formule Formspree.
 4. Vérifier que le filtrage anti-spam de Formspree est actif.
