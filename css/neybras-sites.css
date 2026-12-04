@@ -380,3 +380,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .etiquette-fictif { display: inline-block; margin-bottom: .6rem; padding: .35rem .7rem; border: 1px solid currentColor; border-radius: 4px; font-size: .85rem; font-weight: 600; color: #0E3D52; background: #fff; }
 .lien-budget { margin-top: .9rem; font-size: .95rem; }
 .lien-budget a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Tableau des offres : indication de glissement (mobile et tablette) */
+@media (max-width: 820px) {
+  .compare-offres--seul::before { content: 'Faites glisser le tableau pour voir les trois offres →'; display: block; position: sticky; left: 0; padding: 0 0 .7rem; text-align: center; font-size: .85rem; font-weight: 600; color: var(--bronze); }
+  .section--nuit .compare-offres--seul::before { color: var(--bronze-clair); }
+}
