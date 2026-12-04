@@ -35,14 +35,20 @@ window.NEYBRAS_CONFIG = {
   /* Photographe partenaire : affiché seulement si confirme vaut true. */
   photographe: { confirme: false, texte: '' },
 
-  /* « Qui vous répond » : section masquée tant que afficher vaut false. */
-  quiRepond: { afficher: false, nom: '', fonction: '', presentation: '', photo: '', email: '' },
+  /* « Votre interlocutrice » : masqué tant que photo est vide ou confirme différent de true.
+     photo : chemin d’un portrait professionnel, ex. 'images/interlocutrice.jpg'. */
+  quiRepond: { confirme: false, photo: '', alt: 'Votre interlocutrice chez Neybras', titre: 'Votre interlocutrice',
+    texte: 'La directrice de la publication de Neybras Magazine vous reçoit pour l’entretien de 30 minutes et suit votre projet jusqu’à la mise en ligne.' },
+
+  /* Preuves liées à Neybras Magazine. Vide : rien ne s’affiche.
+     numerosUrl : page des numéros parus (https://…). contributeurs : nombre publié depuis le premier numéro. */
+  magazine: { numerosUrl: '', contributeurs: null },
 
   /* Programme cabinets pilotes. DÉSACTIVÉ tant que le propriétaire n'a pas confirmé la phrase.
      Pour l'afficher : actif: true, et phrase = l'une des deux, selon le cas réel :
      - aucun client référencé : 'Neybras cherche ses premiers cabinets partenaires.'
      - déjà des clients : 'Nous ouvrons quelques places pour de nouveaux cabinets partenaires.' */
-  pilote: { actif: true, phrase: 'Neybras cherche ses premiers cabinets partenaires.', avantage: '', places: null },
+  pilote: { actif: false, phrase: 'Neybras cherche ses premiers cabinets partenaires.', avantage: '', places: null },
 
   offers: {
     /* ── Sites web — prix fixes, sans « à partir de » ── */

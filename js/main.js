@@ -207,7 +207,7 @@ const i18n = {
     'cta-label': 'Première étape',
     'cta-title': 'Prenons un premier échange',
     'cta-body':  'Un appel de 30 minutes, sans engagement. Je vous dis ce que je vois — et nous identifions ensemble si une mission a du sens.',
-    'cta-note':  'Réponse sous 24h · Sans engagement · Visio ou téléphone',
+    'cta-note':  'Réponse sous 24 heures ouvrées · Sans engagement · Visio ou téléphone',
 
     /* media bar */
     'media-label': 'La preuve par mes médias',

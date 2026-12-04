@@ -62,13 +62,23 @@
   }
 
   var qui = $('[data-qui]'), q = CFG.quiRepond;
-  if (qui && q && q.afficher && q.nom && q.fonction && q.presentation) {
-    var box = $('[data-qui-contenu]', qui);
-    if (q.photo) { var img = el('img'); img.src = q.photo; img.alt = q.nom; img.width = 160; img.height = 160; img.loading = 'lazy'; box.appendChild(img); }
-    var d = el('div');
-    d.appendChild(el('h3', q.nom)); d.appendChild(el('p', q.fonction)); d.appendChild(el('p', q.presentation));
-    if (q.email) { var a = el('a', q.email); a.href = 'mailto:' + q.email; d.appendChild(a); }
-    box.appendChild(d); qui.hidden = false;
+  if (qui && q && q.confirme === true && q.photo) {
+    var img = el('img'); img.src = q.photo; img.alt = q.alt; img.width = 160; img.height = 160; img.loading = 'lazy';
+    $('[data-qui-titre]', qui).textContent = q.titre;
+    $('[data-qui-contenu]', qui).append(img, el('p', q.texte));
+    qui.hidden = false;
+  }
+
+  var mag = CFG.magazine || {};
+  var numeros = $('[data-numeros]');
+  if (numeros && /^https:\/\//.test(mag.numerosUrl || '')) {
+    var lien = el('a', 'Lire les numéros parus', 'lien-texte');
+    lien.href = mag.numerosUrl; lien.target = '_blank'; lien.rel = 'noopener'; lien.setAttribute('data-cta', 'magazine-numeros');
+    numeros.appendChild(lien); numeros.hidden = false;
+  }
+  var contrib = $('[data-contributeurs]');
+  if (contrib && mag.contributeurs > 0) {
+    contrib.textContent = mag.contributeurs + ' praticiens et experts publiés depuis le premier numéro'; contrib.hidden = false;
   }
 
   var section = $('[data-preuves-clients]');
