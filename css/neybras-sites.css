@@ -386,3 +386,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   .compare-offres--seul::before { content: 'Faites glisser le tableau pour voir les trois offres →'; display: block; position: sticky; left: 0; padding: 0 0 .7rem; text-align: center; font-size: .85rem; font-weight: 600; color: var(--bronze); }
   .section--nuit .compare-offres--seul::before { color: var(--bronze-clair); }
 }
+
+/* Rendez-vous : le formulaire suit de près le texte d’introduction */
+.page-hero:has(+ #rendez-vous) { padding-bottom: 1.5rem; }
+.page-hero:has(+ #rendez-vous) .hero__lead { margin-bottom: 0; }
+#rendez-vous.section { padding-top: 1.5rem; }
