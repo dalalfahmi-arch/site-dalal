@@ -234,6 +234,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .compare tfoot td { padding-block: 1.2rem; }
 .compare tfoot .btn { padding: .8rem .9rem; font-size: .875rem; white-space: nowrap; }
 .compare__note { text-align: center; font-size: .875rem; color: var(--texte-doux); margin: 1.4rem 0 0; }
+.compare .compare__vide { color: #A8A29E; }
 .compare-cards { display: none; }
 @media (max-width: 859px) {
   .compare-wrap { display: none; }

@@ -49,8 +49,8 @@ window.NEYBRAS_CONFIG = {
     essentiel: {
       name: 'Site Essentiel',
       price: { mad: 7000, xof: 450000 },
-      /* Option deuxième langue : ltr = français ou anglais ; rtl = arabe. */
-      multilingue: { ltr: { mad: 1500, xof: 95000 }, rtl: { mad: 2000, xof: 130000 } },
+      /* Français et anglais inclus ; option : version arabe (rtl). */
+      multilingue: { rtl: { mad: 2000, xof: 130000 } },
       deliveryLine: 'Livraison : 7 jours ouvrés à compter de la réception de l’acompte et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en deux fois',
       payments: [
@@ -62,8 +62,8 @@ window.NEYBRAS_CONFIG = {
     vitrine: {
       name: 'Site Vitrine',
       price: { mad: 13500, xof: 860000 },
-      /* Option deuxième langue : ltr = français ou anglais ; rtl = arabe (le Site Autorité inclut deux langues). Trilingue sur devis. */
-      multilingue: { ltr: { mad: 2000, xof: 130000 }, rtl: { mad: 2500, xof: 160000 } },
+      /* Français et anglais inclus ; option : version arabe (rtl). Le Site Autorité inclut les trois. */
+      multilingue: { rtl: { mad: 2500, xof: 160000 } },
       deliveryLine: 'Livraison : 15 jours ouvrés à compter de la réception de l’acompte, de la tenue de l’entretien éditorial et de la remise complète de vos éléments.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
