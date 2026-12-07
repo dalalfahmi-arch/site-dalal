@@ -12,19 +12,21 @@
   if (form) {
     var ouvert = false;
     var INFOS = {
-      essentiel: { fournir: 'Vos textes finalisés et vos photos.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
+      essentiel: { fournir: 'Vos textes finalisés et vos photos, et vos textes traduits pour une deuxième langue.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
       vitrine: { fournir: 'Vos textes finalisés et vos photos, et vos textes traduits pour une deuxième langue.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' },
       autorite: { fournir: 'Vos textes finalisés, vos photos et vos textes traduits.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' }
     };
     var calcul = function () {
       var offre = form.elements.offre.value, cur = form.elements.devise.value;
-      var langue = form.elements.langue, o = CFG.offers[offre];
-      langue.disabled = offre !== 'vitrine';
-      if (offre !== 'vitrine') { langue.checked = false; }
-      $('[data-calc-langue]', form).textContent = offre === 'autorite' ? 'Deuxième langue : déjà comprise'
-        : offre === 'essentiel' ? 'Deuxième langue : non proposée sur le Site Essentiel' : 'Ajouter une deuxième langue';
+      var o = CFG.offers[offre];
+      form.querySelectorAll('[data-calc-option]').forEach(function (label) {
+        label.hidden = !o.multilingue;
+      });
+      if (!o.multilingue) { form.elements.langue.value = 'aucune'; }
+      var langue = form.elements.langue.value;
+      $('[data-calc-langue]', form).textContent = o.multilingue ? 'Une seule langue' : 'Deux langues déjà comprises';
       var lignes = [[o.name, o.price[cur]]];
-      if (langue.checked) { lignes.push(['Deuxième langue', o.multilingue[cur]]); }
+      if (langue !== 'aucune') { lignes.push([langue === 'rtl' ? 'Version arabe' : 'Deuxième langue', o.multilingue[langue][cur]]); }
       if (form.elements.hebergement.value === 'forfait') { lignes.push(['Nom de domaine et hébergement (1 an)', CFG.hebergement[cur]]); }
       var total = 0, ul = $('[data-calc-lignes]', form);
       ul.textContent = '';
