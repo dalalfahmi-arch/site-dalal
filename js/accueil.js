@@ -12,9 +12,9 @@
   if (form) {
     var ouvert = false;
     var INFOS = {
-      essentiel: { fournir: 'Vos textes finalisés et vos photos, et vos textes traduits pour une deuxième langue.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
-      vitrine: { fournir: 'Vos textes finalisés et vos photos, et vos textes traduits pour une deuxième langue.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' },
-      autorite: { fournir: 'Vos textes finalisés, vos photos et vos textes traduits.', plus: 'Troisième langue, rédaction complète, traduction juridique, prise de vue : sur devis.' }
+      essentiel: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
+      vitrine: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction complète, traduction juridique, prise de vue : sur devis.' },
+      autorite: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction complète, traduction juridique, prise de vue : sur devis.' }
     };
     var calcul = function () {
       var offre = form.elements.offre.value, cur = form.elements.devise.value;
@@ -24,9 +24,9 @@
       });
       if (!o.multilingue) { form.elements.langue.value = 'aucune'; }
       var langue = form.elements.langue.value;
-      $('[data-calc-langue]', form).textContent = o.multilingue ? 'Une seule langue' : 'Deux langues déjà comprises';
+      $('[data-calc-langue]', form).textContent = o.multilingue ? 'Français et anglais' : 'Français, anglais et arabe compris';
       var lignes = [[o.name, o.price[cur]]];
-      if (langue !== 'aucune') { lignes.push([langue === 'rtl' ? 'Version arabe' : 'Deuxième langue', o.multilingue[langue][cur]]); }
+      if (langue !== 'aucune') { lignes.push(['Version arabe', o.multilingue[langue][cur]]); }
       if (form.elements.hebergement.value === 'forfait') { lignes.push(['Nom de domaine et hébergement (1 an)', CFG.hebergement[cur]]); }
       var total = 0, ul = $('[data-calc-lignes]', form);
       ul.textContent = '';
