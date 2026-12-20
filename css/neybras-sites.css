@@ -245,7 +245,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 /* --- Offres : exclusions et comparatif ----------------------------------- */
 .offer-card__excl { font-size: .84rem; color: var(--texte-doux); border-top: 1px solid var(--filet); padding-top: .8rem; margin: 0 0 1.2rem; }
 .offer-card--featured .offer-card__excl { color: rgba(255,255,255,0.82); border-top-color: rgba(255,255,255,0.18); }
-.compare-offres { max-width: 980px; margin: 2.5rem auto 0; overflow-x: auto; }
+.compare-offres { max-width: 980px; margin: 2.5rem auto 0; overflow-x: auto; position: relative; }
 .compare-offres .compare { min-width: 720px; }
 .compare-offres .compare td { width: 24%; vertical-align: top; }
 .compare-offres .compare tbody th { width: 22%; position: sticky; left: 0; background: var(--blanc); }
