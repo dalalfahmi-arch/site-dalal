@@ -226,6 +226,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .compare .is-featured { background: var(--creme); }
 .compare thead .is-featured { box-shadow: inset 0 3px 0 var(--champagne-riche); }
 .compare__name { display: block; font-family: var(--font-titre); font-size: 1.25rem; color: var(--nuit); margin-bottom: .35rem; }
+.compare__vocation { display: block; font-family: var(--font-corps, inherit); font-size: .8125rem; font-weight: 500; line-height: 1.35; color: var(--bronze); margin-bottom: .6rem; min-height: 2.7em; }
 .compare__badge { display: block; font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--bronze); margin-bottom: .35rem; }
 .compare .price__main { font-size: 1.4rem; white-space: nowrap; }
 .compare .price__alt { font-size: .875rem; }
@@ -277,7 +278,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 /* --- /offres : le tableau comparatif seul -------------------------------- */
 .compare-offres--seul { margin-top: 0; }
 .compare-offres--seul .compare tr > :nth-child(4) { background: #0E3D52; color: #FAFAF9; }
-.compare-offres--seul .compare tr > :nth-child(4) :is(.compare__name, .price__main, .price__alt) { color: #FAFAF9; }
+.compare-offres--seul .compare tr > :nth-child(4) :is(.compare__name, .compare__vocation, .price__main, .price__alt) { color: #FAFAF9; }
 .compare-offres--seul .compare tr > :nth-child(4) .btn { background: #FAFAF9; color: #0E3D52; }
 .compare-offres--seul .compare thead .is-featured { box-shadow: inset 0 3px 0 #806534; }
 .compare-offres--seul .compare :is(tbody, tfoot) :is(th, td) { border-top: 1px solid rgba(14,61,82,0.10); }
