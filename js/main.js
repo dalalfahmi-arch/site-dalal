@@ -119,7 +119,7 @@ const i18n = {
     /* hero */
     'hero-surtitle': 'Cabinets juridiques · Institutions financières · Maroc',
     'hero-title':    'L\'influence ne se décrète pas, elle se <em>structure</em>.',
-    'hero-lead':     'Dalal Fahmi — Fondatrice de Neybras Magazine. Je structure l\'autorité numérique des cabinets juridiques et des institutions financières, pour qu\'elle soit enfin à la hauteur de leur expertise.',
+    'hero-lead':     'Dalal FAHMI — Fondatrice de Neybras Magazine. Je structure l\'autorité numérique des cabinets juridiques et des institutions financières, pour qu\'elle soit enfin à la hauteur de leur expertise.',
     'hero-cta1':     '<i class="fa-brands fa-whatsapp me-2"></i>Prendre un premier échange',
     'hero-cta2':     'Découvrir l\'approche',
 
@@ -192,15 +192,15 @@ const i18n = {
     'testi-title':  'Ce qu\'ils disent',
     /* TODO : remplacer "Dalal" par "Neybras" après accord de l'auteur (propos de tiers, mot pour mot). */
     'testi1-quote': '« J\'ai eu le plaisir de collaborer avec Dalal pour la 2<sup>e</sup> édition de Neybras sur une thématique assez complexe, la cyber-résilience. Son leadership rédactionnel est remarquable : elle a compris et su mettre en avant mon expertise. Elle ne publie pas un magazine, elle construit une plateforme d\'influence stratégique. »',
-    'testi1-name':  'Youssef El Amrani',
+    'testi1-name':  'Youssef EL AMRANI',
     'testi1-role':  'Responsable de projet · Recommandation LinkedIn, déc. 2025',
     /* TODO : remplacer "Dalal" par "Neybras" après accord de l'auteur (propos de tiers, mot pour mot). */
     'testi2-quote': '« Dalal apporte à un sujet juridique ce qui manque le plus à notre profession : la clarté. Mes analyses en arbitrage international ont trouvé, dans Neybras Magazine, un cadre éditorial à la hauteur de leur exigence. »',
-    'testi2-name':  'M<sup>e</sup> Driss El Harti',
+    'testi2-name':  'M<sup>e</sup> Driss EL HARTI',
     'testi2-role':  'Avocat au Barreau de Tanger — arbitrage international · Contributeur Neybras',
     /* TODO : remplacer "Dalal" par "Neybras" après accord de l'auteur (propos de tiers, mot pour mot). */
     'testi3-quote': '« Travailler avec Dalal, c\'est voir son expertise traduite sans être trahie. Elle structure le propos, soigne la cohérence, et donne à un contenu spécialisé une vraie portée auprès des décideurs. »',
-    'testi3-name':  'M<sup>e</sup> Amine Lahlou',
+    'testi3-name':  'M<sup>e</sup> Amine LAHLOU',
     'testi3-role':  'Avocat au Barreau de Casablanca — arbitrage · Contributeur Neybras',
 
     /* contact */
