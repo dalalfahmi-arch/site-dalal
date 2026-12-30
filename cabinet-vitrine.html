@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <script>/* URLs propres : /page.html -> /page (sans entrée d'historique). Le canonical couvre le référencement. */if(/\.html$/.test(location.pathname)){location.replace(location.pathname.replace(/(^|\/)index\.html$/,'/').replace(/\.html$/,'')+location.search+location.hash);}</script>
-  <title>Site Vitrine | Site web pour avocats | Neybras</title>
-  <meta name="description" content="Site Vitrine : un site web à plusieurs pages (jusqu’à 5 pages) avec entretien et mise en forme de vos textes, visibilité sur Google dans votre ville et votre fiche Google. Prix forfaitaire." />
+  <title>Pack Cabinet Référence | Site web pour avocats | Neybras</title>
+  <meta name="description" content="Pack Cabinet Référence : jusqu’à 5 pages rédigées par nos soins après un entretien de 45 minutes, fiche Google et tribune sur neybras-magazine.com. Domaine et hébergement inclus la première année." />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <meta name="theme-color" content="#FAFAF9" />
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Neybras" />
-  <meta property="og:title" content="Site Vitrine | Site web pour avocats | Neybras" />
-  <meta property="og:description" content="Site Vitrine : un site web à plusieurs pages (jusqu’à 5 pages) avec entretien et mise en forme de vos textes, visibilité sur Google dans votre ville et votre fiche Google. Prix forfaitaire." />
+  <meta property="og:title" content="Pack Cabinet Référence | Site web pour avocats | Neybras" />
+  <meta property="og:description" content="Pack Cabinet Référence : jusqu’à 5 pages rédigées par nos soins après un entretien de 45 minutes, fiche Google et tribune sur neybras-magazine.com. Domaine et hébergement inclus la première année." />
   <meta property="og:url" content="https://neybras.com/cabinet-vitrine" />
   <meta property="og:image" content="https://neybras.com/images/og-neybras.png" />
   <meta property="og:image:width" content="1200" />
@@ -44,7 +44,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Site Vitrine",
+    "name": "Pack Cabinet Référence",
     "description": "Site web à plusieurs pages (jusqu’à cinq pages) pour les avocats et acteurs du droit.",
     "url": "https://neybras.com/cabinet-vitrine",
     "serviceType": "Conception de site web pour avocats et acteurs du droit",
@@ -68,7 +68,7 @@
       "url": "https://neybras.com/cabinet-vitrine",
       "priceCurrency": "MAD",
       "availability": "https://schema.org/InStock",
-      "price": 13500
+      "price": 11500
     }
   }
   </script>
@@ -94,12 +94,12 @@
       <nav class="nav__links" aria-label="Navigation principale">
         <a href="/offres">Offres</a>
         <a href="/apercus">Aperçus</a>
-        <a href="/#comment-ca-marche">Comment ça marche</a>
+        <a href="/offres#comment-ca-marche">Comment ça marche</a>
         <a href="/faq">FAQ</a>
         <a href="/contact">Contact</a>
       </nav>
       <div class="nav__actions">
-        <a class="btn btn--bordeaux" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="header-reserver">Réserver 30 minutes</a>
+        <a class="btn btn--bordeaux" href="/brief-projet?demande=maquette" data-principal data-cta="header-maquette">Recevoir une maquette</a>
       </div>
     </div>
   </div>
@@ -109,11 +109,11 @@
 <section class="hero page-hero" id="hero">
   <div class="container hero__grid">
     <div class="hero__text">
-      <p class="eyebrow">Site Vitrine · Présentation structurée du cabinet et de ses expertises</p>
+      <p class="eyebrow">Pack Cabinet Référence · Présentation structurée du cabinet et de ses expertises</p>
       <h1 class="hero__title">Un site web pour installer la confiance.</h1>
       <p class="hero__lead">Neybras conçoit des sites web sobres, rapides et professionnels pour les avocats et acteurs du droit. Une présence numérique claire, qui met en valeur votre expertise et facilite le premier contact.</p>
       <div class="hero__actions">
-        <a class="btn btn--bordeaux" target="_blank" rel="noopener" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." data-cta="vitrine-demo" data-booking>Réserver 30 minutes</a>
+        <a class="btn btn--bordeaux" href="/brief-projet?demande=maquette" data-principal data-cta="vitrine-maquette">Recevoir une maquette personnalisée</a>
         <a class="btn btn--outline-nuit" href="#offre" data-cta="vitrine-offre">Voir les détails</a>
       </div>
     </div>
@@ -161,7 +161,7 @@
     <div class="split">
       <div class="reveal">
         <h2 class="section-title">Votre cabinet, présenté avec clarté.</h2>
-        <p class="section-intro">L’offre <strong>Site Vitrine</strong> comprend un site à plusieurs pages, jusqu’à cinq pages dédiées. Elle reprend le socle de l’offre <a href="/cabinet-essentiel">Site Essentiel</a> : conception graphique, formulaire, liens de contact et mentions obligatoires.</p>
+        <p class="section-intro">Le <strong>Pack Cabinet Référence</strong> comprend un site à plusieurs pages, jusqu’à cinq pages dédiées. Il reprend le socle du <a href="/cabinet-essentiel">Pack Cabinet Digital</a> : conception graphique, formulaire, liens de contact et mentions obligatoires.</p>
       </div>
       <ol class="steps reveal">
         <li><strong>Accueil</strong>Présentation du cabinet, de sa mission et de son positionnement.</li>
@@ -183,16 +183,17 @@
       <div class="reveal">
       <ul class="checklist">
         <li>Site à plusieurs pages, 5 pages maximum : Accueil, Le Cabinet, Expertises, Approche &amp; modalités, Contact</li>
-        <li>Français et anglais inclus</li>
-        <li>Version arabe (de droite à gauche) en option : + 2 500 DH TTC / 160 000 F CFA TTC. Le cabinet fournit les textes dans chaque langue.</li>
-        <li>Textes et photos : Vous fournissez vos textes et vos photos. Nous les intégrons et les mettons en forme. Après un entretien de 45 minutes, nous harmonisons vos textes.</li>
+        <li>Site en français. Version anglaise ou arabe sur devis.</li>
+        <li>Rédaction complète de vos textes en français par nos soins, après un entretien de 45 minutes. Vous validez chaque mot.</li>
+        <li>Nom de domaine et hébergement inclus la première année, avec deux adresses courriel professionnelles</li>
+        <li>Une tribune d’expert publiée sur neybras-magazine.com, signalée « Communication partenaire ». Il revient au cabinet de vérifier qu’elle est compatible avec les règles de son Ordre.</li>
         <li>Être trouvé sur Google : Votre site est déclaré à Google. Il est optimisé pour les recherches liées à votre ville et à vos spécialités. Nous créons ou optimisons votre fiche Google (l’encadré sur la carte).</li>
         <li>Intégration des photos fournies par le cabinet</li>
       </ul>
-        <p class="offer-card__excl" style="margin-top:1.2rem"><strong>Non inclus dans ce tarif :</strong> prise de vue et création de visuels, pages au-delà de la cinquième, traduction juridique et rédaction intégrale (sur devis).</p>
-        <p class="offer-card__excl">Livraison : 15 jours ouvrés à compter de la réception de l’acompte, de la tenue de l’entretien éditorial et de la remise complète de vos éléments. Inclut 2 séries de retouches avant mise en ligne.</p>
+        <p class="offer-card__excl" style="margin-top:1.2rem"><strong>Non inclus dans ce tarif :</strong> prise de vue et création de visuels, pages au-delà de la cinquième, autres langues que le français et traduction juridique (sur devis).</p>
+        <p class="offer-card__excl">Livraison : 3 semaines à compter de la validation des textes par le cabinet. Inclut 2 séries de retouches avant mise en ligne.</p>
         <p class="offer-card__excl">Une série regroupe toutes les retouches que vous nous envoyez en une fois : fautes, ajustements de texte, changement de photo, légère retouche de couleur. Un changement de structure, une refonte graphique ou une réécriture après validation de la maquette font l’objet d’un devis.</p>
-        <p class="offer-card__excl"><strong>Nom de domaine et hébergement :</strong> non inclus. Si vous n’avez ni nom de domaine ni hébergement : forfait clé en main, 1 200 DH TTC/an (76 000 F CFA TTC). Il est offert aux abonnés Sérénité Numérique.</p>
+        <p class="offer-card__excl"><strong>À partir de la deuxième année :</strong> nom de domaine et hébergement, 1 500 DH TTC/an (95 000 F CFA TTC). Ce renouvellement est offert aux abonnés Sérénité Numérique.</p>
       </div>
     </div>
   </div>
@@ -201,12 +202,12 @@
 <section class="section section--ivoire">
   <div class="container">
       <div class="offer-card reveal" id="offre" style="max-width:640px;margin-inline:auto;text-align:center">
-        <h2 style="font-size:1.6rem">Site Vitrine</h2>
-        <span class="price price--lg" data-price="vitrine"><span class="price__main">13 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">860 000 F CFA TTC</span></span>
+        <h2 style="font-size:1.6rem">Pack Cabinet Référence</h2>
+        <span class="price price--lg" data-price="vitrine"><span class="price__main">11 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">735 000 F CFA TTC</span></span>
         <div class="offer-card__pay pay" data-pay-block="vitrine"><strong class="pay__title">Paiement en trois fois</strong><span class="pay__line">40 % à la commande</span><span class="pay__line">30 % à la validation de la maquette</span><span class="pay__line">30 % à la mise en ligne</span></div>
         <a class="btn btn--outline-nuit btn--block" href="/brief-projet?offre=vitrine" data-cta="vitrine-lancer">Lancer mon projet</a>
-        <p class="lien-budget"><a href="/#budget" data-cta="lien-calculateur">Estimer le coût de la première année</a></p>
-        <p class="offer-card__pay" style="margin:.9rem 0 0"><em data-text="vitrine.microcopy">Offre Site Vitrine : 13 500 DH TTC. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.</em></p>
+        <p class="lien-budget"><a href="/offres#budget" data-cta="lien-calculateur">Estimer mon budget</a></p>
+        <p class="offer-card__pay" style="margin:.9rem 0 0"><em data-text="vitrine.microcopy">Pack Cabinet Référence : 11 500 DH TTC. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.</em></p>
       </div>
   </div>
 </section>
@@ -216,11 +217,11 @@
     <div class="reveal">
       <p class="eyebrow">Contact</p>
       <h2 class="section-title">Discutons de votre projet.</h2>
-      <p class="contact__body">Réservez un échange de 30 minutes ou envoyez-nous votre demande de projet. Nous vous répondons sous 24 heures ouvrées.</p>
+      <p class="contact__body">Demandez une maquette personnalisée ou envoyez-nous votre demande de projet. Nous vous répondons sous 24 heures ouvrées.</p>
       <div class="contact__actions">
-        <a class="btn btn--light" target="_blank" rel="noopener" data-cta="contact-demo" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." data-booking>Réserver 30 minutes</a>
+        <a class="btn btn--light" href="/brief-projet?demande=maquette" data-principal data-cta="contact-maquette">Recevoir une maquette personnalisée</a>
         <a class="btn btn--ghost-light" href="/brief-projet?offre=vitrine" data-cta="contact-brief">Lancer mon projet</a>
-        <a class="contact__wa" target="_blank" rel="noopener" data-cta="contact-whatsapp" href="https://wa.me/212695199559">Échanger 30 minutes sur WhatsApp</a>
+        <a class="contact__wa" target="_blank" rel="noopener" data-cta="contact-whatsapp" href="https://wa.me/212695199559">Échanger 10 min sur WhatsApp</a>
       </div>
       <p class="contact__note">Réponse sous 24 heures ouvrées · Sans engagement</p>
       <p class="contact__loc">Casablanca · Bouskoura</p>
@@ -245,9 +246,9 @@
       <div class="footer-col">
         <p class="footer-h">Navigation</p>
         <a href="/sites-web-avocats">Sites web pour avocats</a>
-        <a href="/cabinet-essentiel">Site Essentiel</a>
-        <a href="/cabinet-vitrine">Site Vitrine</a>
-        <a href="/cabinet-autorite">Site Autorité</a>
+        <a href="/cabinet-essentiel">Pack Cabinet Digital</a>
+        <a href="/cabinet-vitrine">Pack Cabinet Référence</a>
+        <a href="/cabinet-autorite">Pack Cabinet &amp; Média</a>
         <a href="/serenite-numerique">Sérénité Numérique</a>
         <a href="/apercus">Aperçus</a>
       </div>
@@ -271,7 +272,7 @@
 </footer>
 
 <a class="wa-float" target="_blank" rel="noopener" aria-label="Contacter Neybras sur WhatsApp" data-cta="float-whatsapp"
-   href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes.">
+   href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet.">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-1.9-.9-.3-.1-.5-.2-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 .6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2z"/></svg>
 </a>
 

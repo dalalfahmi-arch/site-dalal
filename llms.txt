@@ -4,11 +4,12 @@
 
 ## Offres de sites web (prix forfaitaires, en DH puis en F CFA)
 
-- Site Essentiel : 7 000 DH TTC / 450 000 F CFA TTC. Une seule page défilante en 4 sections (présentation, domaines d'intervention, parcours, contact), français et anglais inclus ; version arabe en option : + 2 000 DH TTC / 130 000 F CFA TTC. Vous fournissez vos textes et vos photos. Nous les intégrons et les mettons en forme. Liens vers les comptes existants. Votre site est déclaré à Google. Ni fiche Google, ni travail sur les mots que vos clients recherchent. Nom de domaine et hébergement non inclus. Livraison : 7 jours ouvrés à compter de la réception de l'acompte et de la remise complète de vos éléments. Inclut 2 séries de retouches avant mise en ligne. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.
-- Site Vitrine : 13 500 DH TTC / 860 000 F CFA TTC. Site multi-pages (jusqu'à 5 pages), textes et photos fournis par le cabinet, intégrés et mis en forme par Neybras ; après un entretien de 45 minutes, nous harmonisons vos textes ; textes de chaque langue fournis par le cabinet. Votre site est déclaré à Google. Il est optimisé pour les recherches liées à votre ville et à vos spécialités. Nous créons ou optimisons votre fiche Google (l'encadré sur la carte). Français et anglais inclus ; version arabe en option : + 2 500 DH TTC / 160 000 F CFA TTC ; autre langue sur devis. Photos fournies par le cabinet ; nom de domaine et hébergement non inclus. Livraison : 15 jours ouvrés à compter de la réception de l'acompte, de la tenue de l'entretien éditorial et de la remise complète de vos éléments. Inclut 2 séries de retouches avant mise en ligne. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.
-- Site Autorité : 21 500 DH TTC / 1 370 000 F CFA TTC. Architecture complète sur mesure (jusqu'à 10 pages), fiches par associé, pages par pôle d'expertise, trois langues incluses (français, anglais et arabe, textes fournis par le cabinet), nom de domaine et hébergement non inclus, espace publications et actualités, prise de rendez-vous automatisée, publication partenaire incluse dans Neybras Magazine. Vous fournissez vos textes et vos photos. Nous les intégrons et les mettons en forme. Après un entretien de 45 minutes, nous harmonisons vos textes. Votre site est déclaré à Google. Il est optimisé pour les recherches liées à votre ville et à vos spécialités. Nous créons ou optimisons votre fiche Google (l'encadré sur la carte). Livraison : 3 à 4 semaines à compter de la réception de l'acompte, de l'entretien éditorial et des éléments complets. Inclut 2 séries de retouches avant mise en ligne. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.
+- Pack Cabinet Digital : 6 500 DH TTC / 420 000 F CFA TTC. Une page structurée en 4 sections, rédigée en français par Neybras après un appel de 20 minutes. Site en français ; autres langues (anglais, arabe) sur devis. Site déclaré à Google. Livraison : 10 jours ouvrés. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.
+- Pack Cabinet Référence : 11 500 DH TTC / 735 000 F CFA TTC. Jusqu'à 5 pages, rédaction complète en français après un entretien de 45 minutes, fiche Google et référencement local, une tribune d'expert sur neybras-magazine.com (signalée « Communication partenaire »). Site en français ; autres langues (anglais, arabe) sur devis. Livraison : 3 semaines. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.
+- Pack Cabinet & Média : 18 000 DH TTC / 1 150 000 F CFA TTC. Tout le Pack Cabinet Référence, jusqu'à 10 pages, trois langues (français, anglais, arabe), prise de rendez-vous en ligne, espace publications, une page « Parole d'Expert » dans l'édition papier de Neybras Magazine (signalée « Communication partenaire »). Livraison : 4 à 5 semaines. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.
+- Dans les trois packs : nom de domaine et hébergement inclus la première année ; deux séries de retouches ; photos fournies par le cabinet ; textes dans les autres langues que le français fournis par le cabinet, ou traduits sur devis. Les délais courent à compter de la validation des textes par le cabinet.
+- À partir de la deuxième année : 1 500 DH TTC / 95 000 F CFA TTC par an (hébergement, nom de domaine, deux adresses courriel). Offert aux abonnés Sérénité Numérique.
 - Sérénité Numérique (abonnement de maintenance, optionnel), trois formules : Sérénité Essentielle 750 DH TTC / 45 000 F CFA TTC par mois (hébergement sécurisé et SSL, sauvegardes, mises à jour de sécurité, assistance, 1 h de modifications) ; Sérénité Autorité 1 500 DH TTC / 90 000 F CFA TTC par mois (en plus  : surveillance de la disponibilité, 2 h de modifications, 1 contenu par mois, rapport trimestriel) ; Autorité & Visibilité 3 500 DH TTC / 210 000 F CFA TTC par mois (tout l'Autorité, avec 2 contenus par mois au lieu d'un, plus : référencement, veille, 2 posts LinkedIn par mois sans prospection, rapport mensuel).
-- Forfait annuel clé en main : 1 200 DH TTC / 76 000 F CFA TTC par an, non inclus dans le prix de création, pour les cabinets qui n'ont ni nom de domaine ni hébergement. Offert aux abonnés Sérénité Numérique pendant l'abonnement : hébergement, nom de domaine et adresses courriel sont inclus.
 
 ## Conseil éditorial (offre complémentaire, tarifs « à partir de »)
 
@@ -22,12 +23,12 @@ Information et expertise, jamais démarchage ni promesse de résultat. Le client
 
 ## Pages
 
-- [Accueil](https://neybras.com/): présentation, offres, preuves, questions fréquentes
+- [Accueil](https://neybras.com/): présentation, aperçus, packs, contact
 - [Sites web pour avocats](https://neybras.com/sites-web-avocats): offres de sites web pour le droit
-- [Offres](https://neybras.com/offres): tarifs et modalités
-- [Site Essentiel](https://neybras.com/cabinet-essentiel)
-- [Site Vitrine](https://neybras.com/cabinet-vitrine)
-- [Site Autorité](https://neybras.com/cabinet-autorite)
+- [Détail des offres](https://neybras.com/offres): tarifs, délais, budget et modalités
+- [Pack Cabinet Digital](https://neybras.com/cabinet-essentiel)
+- [Pack Cabinet Référence](https://neybras.com/cabinet-vitrine)
+- [Pack Cabinet & Média](https://neybras.com/cabinet-autorite)
 - [Sérénité Numérique](https://neybras.com/serenite-numerique)
 - [Aperçus](https://neybras.com/apercus): maquettes de démonstration de cabinets
 - [Conditions Générales de Vente](https://neybras.com/cgv): périmètre, délais, paiement, propriété, droit applicable
@@ -46,6 +47,6 @@ Information et expertise, jamais démarchage ni promesse de résultat. Le client
 
 ## Contact
 
-- Démonstration de 30 minutes, sans engagement, réponse sous 24 h
+- Maquette personnalisée sur demande ou échange de 10 minutes sur WhatsApp, réponse sous 24 heures ouvrées
 - [WhatsApp](https://wa.me/212695199559)
 - Casablanca, Maroc

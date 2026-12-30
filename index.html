@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <script>/* URLs propres : /page.html -> /page (sans entrée d'historique). Le canonical couvre le référencement. */if(/\.html$/.test(location.pathname)){location.replace(location.pathname.replace(/(^|\/)index\.html$/,'/').replace(/\.html$/,'')+location.search+location.hash);}</script>
-  <title>Neybras | Site web pour cabinet d’avocats, au Maroc et en Afrique</title>
-  <meta name="description" content="Sites web pour avocats, notaires et conseils juridiques au Maroc et en Afrique francophone. Vous fournissez textes et photos, nous les mettons en forme. Prix affichés." />
+  <title>Neybras | Site web clé en main pour cabinet d’avocats, Maroc et Afrique</title>
+  <meta name="description" content="Présence digitale et éditoriale clé en main pour avocats, notaires et conseils juridiques, au Maroc et en Afrique francophone. Nous rédigeons, vous validez. Prix tout compris la première année." />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <meta name="theme-color" content="#FAFAF9" />
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Neybras" />
-  <meta property="og:title" content="Neybras | Site web pour cabinet d’avocats, au Maroc et en Afrique" />
-  <meta property="og:description" content="Sites web pour avocats, notaires et conseils juridiques au Maroc et en Afrique francophone. Vous fournissez textes et photos, nous les mettons en forme. Prix affichés." />
+  <meta property="og:title" content="Neybras | Site web clé en main pour cabinet d’avocats, Maroc et Afrique" />
+  <meta property="og:description" content="Présence digitale et éditoriale clé en main pour avocats, notaires et conseils juridiques, au Maroc et en Afrique francophone. Nous rédigeons, vous validez. Prix tout compris la première année." />
   <meta property="og:url" content="https://neybras.com/" />
   <meta property="og:image" content="https://neybras.com/images/og-neybras.png" />
   <meta property="og:image:width" content="1200" />
@@ -77,51 +77,6 @@
           "url": "https://www.neybras-family.com/"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Combien coûte vraiment le site la première année ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Le prix de création, plus le nom de domaine et l’hébergement. Avec notre forfait clé en main (1 200 DH TTC par an), comptez 8 200 DH TTC pour le Site Essentiel, 14 700 DH TTC pour le Vitrine et 22 700 DH TTC pour l’Autorité. La version arabe ajoute 2 000 DH TTC sur l’Essentiel et 2 500 DH TTC sur le Vitrine ; elle est comprise dans le Site Autorité. Les photos et les prestations sur devis sont en plus. Hors maintenance Sérénité Numérique."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dois-je écrire les textes et fournir les photos ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui, quelle que soit l’offre. Vous fournissez vos textes finalisés et vos photos, nous les intégrons et les mettons en forme. Pour les Sites Vitrine et Autorité, après un entretien de 45 minutes, nous harmonisons vos textes. Besoin d’aide pour rédiger ? La rédaction est proposée sur devis."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Le site respecte-t-il la déontologie de mon Barreau ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Le site est conçu dans le respect des usages de votre profession : pas de publicité, pas de promesse de résultat. Vous validez chaque contenu avant la mise en ligne. La conformité finale relève du cabinet, au regard des règles de son Barreau ou de son Ordre."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Le site et le nom de domaine sont-ils à moi ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui. Après paiement intégral, le site, son code propre et vos contenus sont à vous, ainsi que le nom de domaine. Les composants tiers gardent leurs licences. Vous recevez tous les accès, y compris si vous changez d’hébergeur."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Comment se passe le paiement ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En 2 ou 3 fois selon l’offre : Essentiel 2, Vitrine et Autorité 3. Nous acceptons le virement, la carte bancaire, Wave, Orange Money et Western Union professionnel."
-          }
-        }
-      ]
     }
   ]
 }
@@ -148,12 +103,12 @@
       <nav class="nav__links" aria-label="Navigation principale">
         <a href="/offres">Offres</a>
         <a href="/apercus">Aperçus</a>
-        <a href="/#comment-ca-marche">Comment ça marche</a>
+        <a href="/offres#comment-ca-marche">Comment ça marche</a>
         <a href="/faq">FAQ</a>
         <a href="/contact">Contact</a>
       </nav>
       <div class="nav__actions">
-        <a class="btn btn--bordeaux" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="header-reserver">Réserver 30 minutes</a>
+        <a class="btn btn--bordeaux" href="/brief-projet?demande=maquette" data-principal data-cta="header-maquette">Recevoir une maquette</a>
       </div>
     </div>
   </div>
@@ -166,17 +121,16 @@
   <div class="container">
     <div class="hero__text">
       <p class="eyebrow">Avocats · Notaires · Conseils juridiques</p>
-      <h1 class="hero__title">Le site de votre cabinet d’avocats, pensé dans le respect des usages de votre <em>Barreau</em>.</h1>
-      <p class="hero__lead">Pour les avocats, notaires et conseils juridiques au Maroc et en Afrique francophone.</p>
+      <h1 class="hero__title">La présence digitale et éditoriale de votre cabinet, <em>clé en main</em>.</h1>
+      <p class="hero__lead">Vous n’avez rien à écrire. Après un court échange, nous rédigeons vos textes en français et créons votre site, dans le respect des usages de votre Barreau. Vous validez chaque mot.</p>
       <div class="hero__actions">
-        <a class="btn btn--bordeaux" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="hero-reserver">Réserver 30 minutes (sans engagement)</a>
-        <a class="btn btn--outline-nuit" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-cta="hero-whatsapp">Échanger 30 minutes sur WhatsApp</a>
+        <a class="btn btn--bordeaux" href="/brief-projet?demande=maquette" data-principal data-cta="hero-maquette">Recevoir une maquette personnalisée pour mon cabinet</a>
+        <a class="btn btn--outline-nuit" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet." target="_blank" rel="noopener" data-cta="hero-whatsapp">Échanger 10 min sur WhatsApp</a>
       </div>
-      <p class="hero__tertiaire"><a href="/brief-projet" data-cta="hero-brief">Ou décrire mon projet par écrit</a></p>
       <ul class="hero__puces">
-        <li>Réponse sous 24 heures ouvrées</li>
+        <li>Domaine et hébergement inclus la première année</li>
         <li>Paiement en plusieurs fois</li>
-        <li>Sites en français, anglais ou arabe</li>
+        <li>Réponse sous 24 heures ouvrées</li>
       </ul>
     </div>
   </div>
@@ -188,299 +142,82 @@
     <div class="exemples__grid">
       <a class="exemple" href="/apercus#modele-01" data-cta="accueil-apercu-01">
         <span class="exemple__ecran" style="--e-bg:#0F1B2D;--e-ink:#F3EEE4;--e-acc:#D2A15F" aria-hidden="true"><b>Cabinet Maître Ousmane FALL, Avocat au Barreau de Dakar</b><i></i></span>
-        <span class="exemple__offre">Cabinet Maître Ousmane FALL, Avocat au Barreau de Dakar<br>Site Autorité</span>
+        <span class="exemple__offre">Cabinet Maître Ousmane FALL, Avocat au Barreau de Dakar<br>Pack Cabinet &amp; Média</span>
         <span class="exemple__voir">Voir l’aperçu</span>
       </a>
       <a class="exemple" href="/apercus#modele-02" data-cta="accueil-apercu-02">
         <span class="exemple__ecran" style="--e-bg:#F6F3EC;--e-ink:#1F2A24;--e-acc:#7A5A2B" aria-hidden="true"><b>Cabinet Maître Teresa MAGATIGUI</b><i></i></span>
-        <span class="exemple__offre">Cabinet Maître Teresa MAGATIGUI<br>Site Vitrine</span>
+        <span class="exemple__offre">Cabinet Maître Teresa MAGATIGUI<br>Pack Cabinet Référence</span>
         <span class="exemple__voir">Voir l’aperçu</span>
       </a>
       <a class="exemple" href="/apercus#modele-03" data-cta="accueil-apercu-03">
         <span class="exemple__ecran" style="--e-bg:#FFFFFF;--e-ink:#1F2937;--e-acc:#7F1D1D" aria-hidden="true"><b>Cabinet Salma TAZI</b><i></i></span>
-        <span class="exemple__offre">Cabinet Salma TAZI<br>Site Essentiel</span>
+        <span class="exemple__offre">Cabinet Salma TAZI<br>Pack Cabinet Digital</span>
         <span class="exemple__voir">Voir l’aperçu</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- 3. Bénéfices -->
-<section class="section section--blanc" id="benefices">
-  <div class="container">
-    <span id="probleme"></span><span id="solution"></span>
-    <div class="section-head section-head--center reveal">
-      <h2 class="section-title">Ce qu’un bon site change pour votre cabinet</h2>
-    </div>
-    <div class="cards-3">
-      <div class="pillar reveal"><h3>On comprend ce que vous faites</h3><p>Vos domaines d’intervention se lisent en quelques secondes.</p></div>
-      <div class="pillar reveal"><h3>On vous contacte simplement</h3><p>Formulaire, e-mail et WhatsApp sont à portée de main.</p></div>
-      <div class="pillar reveal"><h3>Votre image reste sobre</h3><p>Un ton d’information, dans le respect des usages de la profession.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Comment ça marche -->
-<section class="section section--ivoire" id="comment-ca-marche">
-  <div class="container">
-    <span id="methode"></span>
-    <div class="section-head section-head--center reveal">
-      <p class="eyebrow">Comment ça marche</p>
-      <h2 class="section-title">Vous fournissez, nous mettons en forme</h2>
-    </div>
-    <ol class="etapes">
-      <li><h3>Entretien de 45 minutes</h3><p>Sites Vitrine et Autorité : vous parlez de votre pratique, puis nous harmonisons vos textes.</p></li>
-      <li><h3>Nous intégrons vos textes</h3><p>Chaque rubrique est mise en page pour se lire vite, sur ordinateur comme sur mobile.</p></li>
-      <li><h3>Vous validez mot à mot</h3><p>Rien n’est publié en votre nom sans votre accord.</p></li>
-      <li><h3>Mise en ligne</h3><p>7 jours ouvrés (Essentiel) après acompte et éléments complets. 15 jours ouvrés (Vitrine) et 3 à 4 semaines (Autorité) après acompte, entretien et éléments complets.</p></li>
-    </ol>
-    <p class="compare__note">Pour toutes les offres, vos textes finalisés et vos photos sont à remettre sous 10 jours ouvrés après validation du devis.</p>
-    <div class="deux-col">
-      <div class="encart">
-        <h3>Vos photos</h3>
-        <ul>
-          <li>Un portrait récent et net, en haute définition.</li>
-          <li>Lumière naturelle, de face, sur un fond uni.</li>
-          <li>La tenue que vous portez avec vos clients.</li>
-          <li>Seulement des images que vous avez le droit de publier.</li>
-        </ul>
-        <p data-photographe hidden></p>
-      </div>
-      <div class="encart">
-        <details>
-          <summary>Ce que nous vous demanderons</summary>
-          <ul>
-            <li>Vos textes finalisés</li>
-            <li>CV de chaque avocat présenté</li>
-            <li>Plaquette du cabinet, si elle existe</li>
-            <li>Liste de vos domaines d’intervention</li>
-            <li>Photo professionnelle</li>
-            <li>Logo, si vous en avez un</li>
-            <li>Mentions exigées par votre Barreau ou Ordre</li>
-          </ul>
-        </details>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 5. Offres et coût réel -->
+<!-- 3. Offres -->
 <section class="section section--blanc section--nuit" id="offres">
   <div class="container">
     <div class="section-head section-head--center reveal">
       <p class="eyebrow">Les offres</p>
-      <h2 class="section-title">Nos offres</h2>
-      <p class="section-intro">Prix de création affichés en dirhams et en francs CFA, toutes taxes comprises.</p>
-      <p class="section-intro">Recommandé pour la plupart des cabinets établis : le Site Vitrine.</p>
+      <h2 class="section-title">Trois packs, tout compris</h2>
+      <p class="section-intro">Le prix affiché comprend la création, la rédaction en français, le nom de domaine et l’hébergement de la première année.</p>
     </div>
-    <div class="compare-offres compare-offres--seul reveal" role="region" aria-label="Comparatif des trois offres" tabindex="0">
+    <div class="compare-offres compare-offres--seul reveal" role="region" aria-label="Comparatif des trois packs" tabindex="0">
       <table class="compare">
-        <caption class="sr-only">Comparatif des offres Site Essentiel, Site Vitrine et Site Autorité</caption>
+        <caption class="sr-only">Comparatif du Pack Cabinet Digital, du Pack Cabinet Référence et du Pack Cabinet &amp; Média</caption>
         <thead>
           <tr>
             <td></td>
-            <th scope="col"><span class="compare__name">Site Essentiel</span><span class="compare__vocation">Présence professionnelle</span><span class="price" data-price="essentiel"><span class="price__main">7 000 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">450 000 F CFA TTC</span></span></th>
-            <th scope="col" class="is-featured"><span class="compare__name">Site Vitrine</span><span class="compare__vocation">Présentation structurée du cabinet et de ses expertises</span><span class="price" data-price="vitrine"><span class="price__main">13 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">860 000 F CFA TTC</span></span></th>
-            <th scope="col"><span class="compare__name">Site Autorité</span><span class="compare__vocation">Plateforme institutionnelle complète</span><span class="price" data-price="autorite"><span class="price__main">21 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">1 370 000 F CFA TTC</span></span></th>
+            <th scope="col"><span class="compare__name">Pack Cabinet Digital</span><span class="compare__vocation">Présence professionnelle</span><span class="price" data-price="essentiel"><span class="price__main">6 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">420 000 F CFA TTC</span></span><span class="compare__compris">Tout compris la 1re année</span></th>
+            <th scope="col" class="is-featured"><span class="compare__name">Pack Cabinet Référence</span><span class="compare__vocation">Présentation structurée du cabinet et de ses expertises</span><span class="price" data-price="vitrine"><span class="price__main">11 500 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">735 000 F CFA TTC</span></span><span class="compare__compris">Tout compris la 1re année</span></th>
+            <th scope="col"><span class="compare__name">Pack Cabinet &amp; Média</span><span class="compare__vocation">Plateforme institutionnelle complète</span><span class="price" data-price="autorite"><span class="price__main">18 000 DH TTC</span><span class="sr-only"> · </span><span class="price__alt">1 150 000 F CFA TTC</span></span><span class="compare__compris">Tout compris la 1re année</span></th>
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Format du site</th><td>1 page (4 rubriques)</td><td class="is-featured">Jusqu’à 5 pages</td><td>Jusqu’à 10 pages sur mesure</td></tr>
-          <tr><th scope="row">Langues</th><td>Français et anglais inclus<br>• Option arabe (RTL) : + 2 000 DH TTC (130 000 F CFA)</td><td class="is-featured">Français et anglais inclus<br>• Option arabe (RTL) : + 2 500 DH TTC (160 000 F CFA)</td><td>3 langues incluses<br>(français, anglais et arabe RTL)</td></tr>
-          <tr><th scope="row">Textes et photos</th><td>Intégration et mise en forme de vos contenus</td><td class="is-featured">Intégration et mise en forme de vos contenus</td><td>Intégration et mise en forme de vos contenus</td></tr>
-          <tr><th scope="row">Harmonisation éditoriale (entretien 45 min)</th><td><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td class="is-featured">Comprise</td><td>Comprise</td></tr>
-          <tr><th scope="row">Visibilité Google</th><td>Indexation Google de base</td><td class="is-featured">Indexation Google de base</td><td>Indexation Google de base</td></tr>
-          <tr><th scope="row">Fiche Google et SEO local (ville et spécialités)</th><td><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td class="is-featured">Compris</td><td>Compris</td></tr>
-          <tr><th scope="row">Prise de contact</th><td>Formulaire + WhatsApp, LinkedIn, e-mail</td><td class="is-featured">Formulaire + WhatsApp, LinkedIn, e-mail</td><td>Formulaire + WhatsApp, LinkedIn, e-mail</td></tr>
+          <tr><th scope="row">Votre site</th><td>1 page structurée</td><td class="is-featured">Jusqu’à 5 pages</td><td>Jusqu’à 10 pages</td></tr>
+          <tr><th scope="row">Rédaction des textes en français</th><td>Comprise, après un appel de 20 minutes</td><td class="is-featured">Comprise, après un entretien de 45 minutes</td><td>Comprise, après un entretien de 45 minutes</td></tr>
+          <tr><th scope="row">Langues</th><td>Français</td><td class="is-featured">Français</td><td>Français, anglais et arabe</td></tr>
+          <tr><th scope="row">Domaine et hébergement</th><td>Inclus la 1re année</td><td class="is-featured">Inclus la 1re année</td><td>Inclus la 1re année</td></tr>
+          <tr><th scope="row">Fiche Google</th><td><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td class="is-featured">Comprise</td><td>Comprise</td></tr>
           <tr><th scope="row">Prise de rendez-vous en ligne</th><td><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td class="is-featured"><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td>Comprise</td></tr>
-          <tr><th scope="row">Domaine et hébergement</th><td>Option clé en main : 1 200 DH TTC/an (76 000 F CFA)</td><td class="is-featured">Option clé en main : 1 200 DH TTC/an (76 000 F CFA)</td><td>Option clé en main : 1 200 DH TTC/an (76 000 F CFA)</td></tr>
-          <tr><th scope="row">Retouches incluses</th><td>2 séries avant mise en ligne</td><td class="is-featured">2 séries avant mise en ligne</td><td>2 séries avant mise en ligne</td></tr>
-          <tr><th scope="row">Délai de livraison</th><td>7 jours ouvrés</td><td class="is-featured">15 jours ouvrés</td><td>3 à 4 semaines</td></tr>
-          <tr><th scope="row">Paiement</th><td>50 % commande · 50 % livraison</td><td class="is-featured">40 % commande · 30 % maquette · 30 % mise en ligne</td><td>40 % commande · 30 % maquette · 30 % mise en ligne</td></tr>
-          <tr class="compare__exclu"><th scope="row">Options sur devis</th><td>Rédaction, traduction, SEO local, visuels</td><td class="is-featured">Pages sup., rédaction, traduction, visuels</td><td>Pages sup., rédaction, traduction, visuels</td></tr>
+          <tr><th scope="row">Neybras Magazine *</th><td><span class="compare__vide" aria-hidden="true">—</span><span class="sr-only">Non compris</span></td><td class="is-featured">1 tribune d’expert sur neybras-magazine.com</td><td>1 page « Parole d’Expert » dans l’édition papier, et 1 tribune d’expert en ligne</td></tr>
         </tbody>
         <tfoot>
           <tr>
             <td></td>
-            <td><a class="btn btn--outline-nuit" href="/brief-projet?offre=essentiel" data-cta="offre-essentiel">Lancer mon projet</a><a class="compare__detail" href="/cabinet-essentiel">Détail de l’offre</a></td>
-            <td class="is-featured"><a class="btn btn--outline-nuit" href="/brief-projet?offre=vitrine" data-cta="offre-vitrine">Lancer mon projet</a><a class="compare__detail" href="/cabinet-vitrine">Détail de l’offre</a></td>
-            <td><a class="btn btn--outline-nuit" href="/brief-projet?offre=autorite" data-cta="offre-autorite">Lancer mon projet</a><a class="compare__detail" href="/cabinet-autorite">Détail de l’offre</a></td>
+            <td><a class="btn btn--outline-nuit" href="/brief-projet?offre=essentiel" data-cta="offre-essentiel">Lancer mon projet</a><a class="compare__detail" href="/cabinet-essentiel">Détail du pack</a></td>
+            <td class="is-featured"><a class="btn btn--outline-nuit" href="/brief-projet?offre=vitrine" data-cta="offre-vitrine">Lancer mon projet</a><a class="compare__detail" href="/cabinet-vitrine">Détail du pack</a></td>
+            <td><a class="btn btn--outline-nuit" href="/brief-projet?offre=autorite" data-cta="offre-autorite">Lancer mon projet</a><a class="compare__detail" href="/cabinet-autorite">Détail du pack</a></td>
           </tr>
         </tfoot>
       </table>
     </div>
-    <div class="apres-ligne">
-      <p><strong>Après la mise en ligne : Sérénité Numérique</strong></p>
-      <p><span aria-hidden="true">🔹</span> <strong>Sérénité Essentielle</strong>, <span data-money="serenite_essentielle.price">750 DH TTC</span>/mois (<span data-xof="serenite_essentielle">45 000 F CFA TTC</span>) : hébergement, nom de domaine, sauvegardes, mises à jour de sécurité, assistance et 1 h de modifications par mois.</p>
-      <p><span aria-hidden="true">🔹</span> <strong>Sérénité Autorité</strong>, <span data-money="serenite_autorite.price">1 500 DH TTC</span>/mois (<span data-xof="serenite_autorite">90 000 F CFA TTC</span>) : tout l’Essentielle, plus la surveillance du site, 2 h de modifications, 1 contenu par mois et un rapport trimestriel.</p>
-      <p><span aria-hidden="true">🔹</span> <strong>Autorité &amp; Visibilité</strong>, <span data-money="serenite_visibilite.price">3 500 DH TTC</span>/mois (<span data-xof="serenite_visibilite">210 000 F CFA TTC</span>) : tout l’Autorité, avec 2 contenus par mois au lieu d’un, plus le suivi de votre visibilité sur Google (sans garantie de position), une veille, 2 posts LinkedIn par mois et un rapport mensuel.</p>
-      <p>Sans engagement après la première année. <a href="/serenite-numerique" data-cta="accueil-serenite">Voir Sérénité Numérique</a></p>
-    </div>
-    <div class="a-savoir">
-      <h3>À savoir avant de démarrer</h3>
-      <h4>Délais et contenus</h4>
-      <p class="compare__note">Les délais courent à compter de la réception de votre acompte et de vos contenus (textes fournis par votre cabinet pour chaque langue choisie), ainsi qu’après notre entretien éditorial pour les Sites Vitrine et Autorité.</p>
-      <h4>Retouches et prestations</h4>
-      <p class="compare__note">Les retouches incluses concernent des ajustements groupés (texte, photo, couleur), tandis que les modifications structurelles ou hors offre font l’objet d’un devis.</p>
-    </div>
-    <p class="compare__note">Le nom de domaine est votre adresse sur internet (exemple : cabinet.ma). L’hébergement est l’espace où votre site est conservé. Ils ne sont pas inclus dans le prix de création. Si vous n’avez ni nom de domaine ni hébergement : <a href="/offres#cle-en-main">forfait clé en main</a>, 1 200 DH TTC/an (76 000 F CFA TTC). Il est offert aux abonnés <a href="/serenite-numerique">Sérénité Numérique</a>.</p>
+    <p class="compare__note">À partir de la deuxième année : 1 500 DH TTC/an (95 000 F CFA TTC) pour le nom de domaine et l’hébergement. Packs Digital et Référence : autres langues sur devis. Pack Média : textes en anglais et en arabe fournis par le cabinet, ou traduits sur devis.</p>
+    <p class="compare__note">* Publication signalée « Communication partenaire ». La rédaction du magazine garde la maîtrise de ce qu’elle publie. Il revient au cabinet de vérifier que cette publication est compatible avec les règles de son Ordre.</p>
+    <p class="apres-ligne"><a href="/offres" data-cta="accueil-detail-offres">Voir le détail des offres</a></p>
   </div>
 </section>
 
-<section class="section section--creme" id="budget">
+<!-- 4. Qui vous répond, et Neybras Magazine -->
+<section class="section section--ivoire" id="qui">
   <div class="container">
-    <div class="section-head section-head--center">
-      <h2 class="section-title">Combien ça coûte vraiment la première année</h2>
-      <p class="section-intro">Création, plus nom de domaine et hébergement pendant un an (forfait clé en main). Hors maintenance Sérénité Numérique.</p>
-    </div>
-    <div class="budget__totaux">
-      <div class="encart">Site Essentiel<strong>8 200 DH TTC</strong>526 000 F CFA TTC</div>
-      <div class="encart">Site Vitrine<strong>14 700 DH TTC</strong>936 000 F CFA TTC</div>
-      <div class="encart">Site Autorité<strong>22 700 DH TTC</strong>1 446 000 F CFA TTC</div>
-    </div>
-    <div class="deux-col" data-packs hidden></div>
-    <form class="calc" data-calc hidden>
-      <div class="encart">
-        <h3>Mon budget réel</h3>
-        <fieldset>
-          <legend>Offre</legend>
-          <label><input type="radio" name="offre" value="essentiel"> Site Essentiel</label>
-          <label><input type="radio" name="offre" value="vitrine" checked> Site Vitrine</label>
-          <label><input type="radio" name="offre" value="autorite"> Site Autorité</label>
-        </fieldset>
-        <fieldset>
-          <legend>Langues</legend>
-          <label><input type="radio" name="langue" value="aucune" checked> <span data-calc-langue>Français et anglais</span></label>
-          <label data-calc-option><input type="radio" name="langue" value="rtl"> Ajouter la version arabe</label>
-        </fieldset>
-        <fieldset>
-          <legend>Nom de domaine et hébergement</legend>
-          <label><input type="radio" name="hebergement" value="forfait" checked> J’ai besoin du forfait</label>
-          <label><input type="radio" name="hebergement" value="propre"> J’ai déjà les deux</label>
-        </fieldset>
-        <fieldset>
-          <legend>Devise</legend>
-          <label><input type="radio" name="devise" value="mad" checked> Dirhams (DH)</label>
-          <label><input type="radio" name="devise" value="xof"> Francs CFA</label>
-        </fieldset>
-      </div>
-      <div class="encart">
-        <h3>Estimation première année</h3>
-        <ul class="calc__lignes" data-calc-lignes></ul>
-        <output class="calc__total" data-calc-total aria-live="polite"></output>
-        <p><strong>Vous fournissez :</strong> <span data-calc-fournir></span></p>
-        <p><strong>En plus :</strong> <span data-calc-plus></span></p>
-        <p>Les années suivantes : le forfait annuel, ou Sérénité Numérique.</p>
-        <a class="btn btn--bordeaux" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="calculateur-reserver">Réserver 30 minutes (sans engagement)</a>
-      </div>
-    </form>
-  </div>
-</section>
-
-<!-- 6. Preuves -->
-<section class="section section--blanc" id="preuves">
-  <div class="container">
-    <div class="credibilite reveal">
-      <div class="credibilite__text">
-        <p class="eyebrow">UNE CRÉDIBILITÉ ÉDITORIALE</p>
-        <h2 class="section-title">Le droit, nous le publions déjà.</h2>
-        <p>Neybras est adossé à Neybras Magazine, revue de référence consacrée au droit des affaires, à la finance et à l’investissement au Maroc et en Afrique francophone. Chaque semaine, des praticiens du droit et experts financiers y publient leurs analyses.</p>
-        <p>Cette pratique quotidienne du texte juridique nourrit directement la conception de votre site : précision du vocabulaire, hiérarchie de l’information et sens de la nuance.</p>
-      </div>
-      <a class="btn btn--outline-nuit credibilite__link" href="https://www.neybras-magazine.com/" target="_blank" rel="noopener" data-cta="credibilite_magazine">Découvrir Neybras Magazine <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section class="section section--ivoire" id="pourquoi">
-  <div class="container">
-    <span id="apropos"></span>
-    <div class="section-head section-head--center reveal">
-      <p class="eyebrow">Pourquoi Neybras</p>
-      <h2 class="section-title">Un cadre clair, écrit à l’avance</h2>
-    </div>
-    <div class="cards-4">
-      <div class="pillar reveal"><h3>Vos codes</h3><p>Neybras Magazine traite du droit et de la finance. Nous connaissons votre vocabulaire.</p></div>
-      <div class="pillar reveal"><h3>La sobriété</h3><p>Pas de publicité agressive. Votre expertise est présentée avec mesure.</p></div>
-      <div class="pillar reveal"><h3>La technique</h3><p>Le site s’affiche sur ordinateur et sur téléphone. Le formulaire est protégé.</p></div>
-      <div class="pillar reveal"><h3>Vos langues</h3><p>Français et anglais dans chaque offre ; l’arabe en option, ou compris dans le Site Autorité. La version arabe se lit de droite à gauche.</p></div>
-    </div>
-    <div class="deux-col" style="margin-top:1.6rem">
-      <div class="deonto reveal">
-      <h3>Un cadre déontologique clair</h3>
-      <p>Neybras conçoit les sites dans le cadre des règles de votre profession. Le ton est celui de l’analyse juridique.</p>
-      <ul>
-        <li>Information et expertise : jamais de démarchage, jamais de promesse de résultat.</li>
-        <li>Vous validez chaque contenu publié en votre nom, avant toute mise en ligne.</li>
-        <li>Aucun dossier ni donnée confidentielle n’apparaît sur le site.</li>
-        <li>Pas de ton publicitaire, pas de mise en avant comparative.</li>
-        <li>La conformité finale relève du cabinet, au regard des usages de son barreau ou de son Ordre.</li>
-      </ul>
-    </div>
-      <div class="encart">
-        <h3>Nos engagements</h3>
-        <ul class="garanties">
-          <li>Vous validez chaque contenu avant sa mise en ligne.</li>
-          <li>Deux séries de retouches avant mise en ligne sont incluses.</li>
-          <li>Après paiement intégral, le site, son code propre et vos contenus sont à vous (composants tiers sous leurs licences).</li>
-          <li>Vous recevez tous les accès : hébergement, nom de domaine, administration.</li>
-        </ul>
-        <p><a class="lien-texte" href="/cgv">Lire les conditions générales de vente</a></p>
+    <div class="qui">
+      <img class="qui__photo" src="images/dalal-pro.webp" alt="Dalal Fahmi, Directrice de la publication de Neybras Magazine" width="1000" height="1250" loading="lazy">
+      <div class="qui__texte">
+        <p class="eyebrow">Qui vous répond</p>
+        <h2 class="section-title">Dalal Fahmi</h2>
+        <p class="qui__role">Directrice de la publication de Neybras Magazine</p>
+        <p>« En tant que fondatrice de Neybras Magazine, j’accompagne quotidiennement les praticiens du droit dans la valorisation de leur expertise. »</p>
+        <h3>Le droit, nous le publions déjà</h3>
+        <p>Neybras est adossé à Neybras Magazine, revue consacrée au droit des affaires, à la finance et à l’investissement au Maroc et en Afrique francophone. Cette pratique du texte juridique nourrit la rédaction de votre site : précision du vocabulaire, hiérarchie de l’information, sens de la nuance.</p>
+        <a class="btn btn--outline-nuit" href="https://www.neybras-magazine.com/" target="_blank" rel="noopener" data-cta="credibilite_magazine">Découvrir Neybras Magazine</a>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section section--blanc" id="temoignages" data-preuves-clients hidden>
-  <div class="container">
-    <div data-temoignages hidden></div>
-    <div class="encart" data-pilote hidden>
-      <h2 class="section-title">Programme cabinets pilotes</h2>
-      <p><span data-pilote-phrase></span> Les modalités vous sont précisées lors de l’entretien.</p>
-      <p data-pilote-modalites hidden></p>
-      <a class="btn btn--bordeaux" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="pilote-reserver">Réserver 30 minutes (sans engagement)</a>
-    </div>
-  </div>
-</section>
-
-<!-- 7. Qui vous répond (masqué tant que js/config.js n’est pas rempli) -->
-<section class="section section--ivoire" id="qui" data-qui hidden>
-  <div class="container">
-    <h2 class="section-title">Qui vous répond</h2>
-    <div class="deux-col" data-qui-contenu></div>
-  </div>
-</section>
-
-<!-- 8. FAQ -->
-<section class="section section--creme" id="faq">
-  <div class="container">
-    <div class="section-head section-head--center reveal">
-      <p class="eyebrow">Questions fréquentes</p>
-      <h2 class="section-title">Les cinq questions à régler avant de commencer</h2>
-    </div>
-    <div class="faq reveal">
-      <details class="faq__item">
-        <summary>Combien coûte vraiment le site la première année ?</summary>
-        <p>Le prix de création, plus le nom de domaine et l’hébergement. Avec notre forfait clé en main (1 200 DH TTC par an), comptez 8 200 DH TTC pour le Site Essentiel, 14 700 DH TTC pour le Vitrine et 22 700 DH TTC pour l’Autorité. La version arabe ajoute 2 000 DH TTC sur l’Essentiel et 2 500 DH TTC sur le Vitrine ; elle est comprise dans le Site Autorité. Les photos et les prestations sur devis sont en plus. Hors maintenance Sérénité Numérique.</p>
-      </details>
-      <details class="faq__item">
-        <summary>Dois-je écrire les textes et fournir les photos ?</summary>
-        <p>Oui, quelle que soit l’offre. Vous fournissez vos textes finalisés et vos photos, nous les intégrons et les mettons en forme. Pour les Sites Vitrine et Autorité, après un entretien de 45 minutes, nous harmonisons vos textes. Besoin d’aide pour rédiger ? La rédaction est proposée sur devis.</p>
-      </details>
-      <details class="faq__item">
-        <summary>Le site respecte-t-il la déontologie de mon Barreau ?</summary>
-        <p>Le site est conçu dans le respect des usages de votre profession : pas de publicité, pas de promesse de résultat. Vous validez chaque contenu avant la mise en ligne. La conformité finale relève du cabinet, au regard des règles de son Barreau ou de son Ordre.</p>
-      </details>
-      <details class="faq__item">
-        <summary>Le site et le nom de domaine sont-ils à moi ?</summary>
-        <p>Oui. Après paiement intégral, le site, son code propre et vos contenus sont à vous, ainsi que le nom de domaine. Les composants tiers gardent leurs licences. Vous recevez tous les accès, y compris si vous changez d’hébergeur.</p>
-      </details>
-      <details class="faq__item">
-        <summary>Comment se passe le paiement ?</summary>
-        <p>En 2 ou 3 fois selon l’offre : Essentiel 2, Vitrine et Autorité 3. Nous acceptons le virement, la carte bancaire, Wave, Orange Money et Western Union professionnel.</p>
-      </details>
-    </div>
-    <p class="reveal" style="text-align:center;margin-top:1.6rem"><a class="btn btn--outline-nuit" href="/faq" data-cta="faq-toutes-questions">Toutes les questions</a></p>
   </div>
 </section>
 
@@ -489,14 +226,13 @@
   <div class="container contact__inner contact__inner--wide">
     <div class="reveal">
       <p class="eyebrow">Première étape</p>
-      <h2 class="section-title">Prenons 30 minutes.</h2>
-      <p class="contact__body">Un échange en visio ou par téléphone, sans engagement.</p>
+      <h2 class="section-title">Voyez votre futur site avant de décider.</h2>
+      <p class="contact__body">Demandez une maquette personnalisée, ou posez vos questions en dix minutes sur WhatsApp. Sans engagement.</p>
       <div class="contact__actions">
-        <a class="btn btn--light" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-booking data-cta="contact-reserver">Réserver 30 minutes (sans engagement)</a>
-        <a class="btn btn--ghost-light" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes." target="_blank" rel="noopener" data-cta="contact-whatsapp">Échanger 30 minutes sur WhatsApp</a>
+        <a class="btn btn--light" href="/brief-projet?demande=maquette" data-principal data-cta="contact-maquette">Recevoir une maquette personnalisée</a>
+        <a class="btn btn--ghost-light" href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet." target="_blank" rel="noopener" data-cta="contact-whatsapp">Échanger 10 min sur WhatsApp</a>
       </div>
-      <p class="contact__note">Réponse sous 24 heures ouvrées · <a class="lien-texte" href="/brief-projet" data-cta="contact-brief">Décrire mon projet</a> · <a class="lien-texte" href="mailto:dalal.fahmi@neybras.com" data-cta="contact-email">dalal.fahmi@neybras.com</a></p>
-      <p class="contact__note">Vous êtes notaire, juriste d’entreprise ou conseil juridique ? Nos offres s’adaptent à votre profession. <a class="lien-texte" href="/brief-projet?parcours=entreprise" data-cta="autres-profils">Parlons-en</a>.</p>
+      <p class="contact__note">Réponse sous 24 heures ouvrées · <a class="lien-texte" href="/rendez-vous" data-cta="contact-rendez-vous">Prendre rendez-vous</a> · <a class="lien-texte" href="mailto:dalal.fahmi@neybras.com" data-cta="contact-email">dalal.fahmi@neybras.com</a></p>
       <p class="contact__loc">Casablanca · Bouskoura</p>
     </div>
   </div>
@@ -519,9 +255,9 @@
       <div class="footer-col">
         <p class="footer-h">Navigation</p>
         <a href="/sites-web-avocats">Sites web pour avocats</a>
-        <a href="/cabinet-essentiel">Site Essentiel</a>
-        <a href="/cabinet-vitrine">Site Vitrine</a>
-        <a href="/cabinet-autorite">Site Autorité</a>
+        <a href="/cabinet-essentiel">Pack Cabinet Digital</a>
+        <a href="/cabinet-vitrine">Pack Cabinet Référence</a>
+        <a href="/cabinet-autorite">Pack Cabinet &amp; Média</a>
         <a href="/serenite-numerique">Sérénité Numérique</a>
         <a href="/apercus">Aperçus</a>
       </div>
@@ -545,14 +281,12 @@
 </footer>
 
 <a class="wa-float" target="_blank" rel="noopener" aria-label="Contacter Neybras sur WhatsApp" data-cta="float-whatsapp"
-   href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes.">
+   href="https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet.">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-1.9-.9-.3-.1-.5-.2-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 .6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2z"/></svg>
 </a>
 
 <script src="js/config.js"></script>
 <script src="js/prices.js"></script>
 <script src="js/neybras.js" defer></script>
-<script src="js/temoignages.js" defer></script>
-<script src="js/accueil.js" defer></script>
 </body>
 </html>

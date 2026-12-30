@@ -1,98 +1,29 @@
-/* Calculateur « Mon budget réel » et blocs pilotés par js/config.js */
+/* Calculateur « Mon budget réel » (page /offres), alimenté par js/config.js */
 (function () {
   'use strict';
   var CFG = window.NEYBRAS_CONFIG;
-  if (!CFG) { return; }
-  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var form = document.querySelector('[data-calc]');
+  if (!CFG || !form) { return; }
+  var $ = function (s) { return form.querySelector(s); };
   function track(nom) { if (typeof window.gtag === 'function') { window.gtag('event', nom); } }
-  function fmt(n, cur) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202F') + (cur === 'xof' ? '\u00A0F CFA TTC' : '\u00A0DH TTC'); }
-  function el(tag, txt, cls) { var e = document.createElement(tag); if (txt) { e.textContent = txt; } if (cls) { e.className = cls; } return e; }
+  function fmt(n, cur) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202F') + (cur === 'xof' ? '\u00A0F\u00A0CFA TTC' : '\u00A0DH TTC'); }
+  function el(tag, txt) { var e = document.createElement(tag); e.textContent = txt || ''; return e; }
 
-  var form = $('[data-calc]');
-  if (form) {
-    var ouvert = false;
-    var INFOS = {
-      essentiel: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction, prise de vue et visuels : non compris.' },
-      vitrine: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction complète, traduction juridique, prise de vue : sur devis.' },
-      autorite: { fournir: 'Vos textes finalisés dans chaque langue du site et vos photos.', plus: 'Rédaction complète, traduction juridique, prise de vue : sur devis.' }
-    };
-    var calcul = function () {
-      var offre = form.elements.offre.value, cur = form.elements.devise.value;
-      var o = CFG.offers[offre];
-      form.querySelectorAll('[data-calc-option]').forEach(function (label) {
-        label.hidden = !o.multilingue;
-      });
-      if (!o.multilingue) { form.elements.langue.value = 'aucune'; }
-      var langue = form.elements.langue.value;
-      $('[data-calc-langue]', form).textContent = o.multilingue ? 'Français et anglais' : 'Français, anglais et arabe compris';
-      var lignes = [[o.name, o.price[cur]]];
-      if (langue !== 'aucune') { lignes.push(['Version arabe', o.multilingue[langue][cur]]); }
-      if (form.elements.hebergement.value === 'forfait') { lignes.push(['Nom de domaine et hébergement (1 an)', CFG.hebergement[cur]]); }
-      var total = 0, ul = $('[data-calc-lignes]', form);
-      ul.textContent = '';
-      lignes.forEach(function (l) {
-        total += l[1];
-        var li = el('li'); li.appendChild(el('span', l[0])); li.appendChild(el('span', fmt(l[1], cur))); ul.appendChild(li);
-      });
-      $('[data-calc-total]', form).textContent = fmt(total, cur);
-      $('[data-calc-fournir]', form).textContent = INFOS[offre].fournir;
-      $('[data-calc-plus]', form).textContent = INFOS[offre].plus;
-    };
-    form.addEventListener('change', function () {
-      if (!ouvert) { ouvert = true; track('calculateur_ouvert'); }
-      calcul();
-    });
-    form.addEventListener('submit', function (e) { e.preventDefault(); });
-    form.hidden = false;
+  var ouvert = false;
+  function calcul() {
+    var o = CFG.offers[form.elements.offre.value], cur = form.elements.devise.value;
+    var total = o.price[cur], lignes = [[o.name, fmt(total, cur)], ['Langues', form.elements.offre.value === 'autorite' ? 'français, anglais, arabe' : 'français'], ['Rédaction en français', 'comprise'], ['Nom de domaine et hébergement (1 an)', 'compris']];
+    var ul = $('[data-calc-lignes]');
+    ul.textContent = '';
+    lignes.forEach(function (l) { var li = el('li'); li.appendChild(el('span', l[0])); li.appendChild(el('span', l[1])); ul.appendChild(li); });
+    $('[data-calc-total]').textContent = fmt(total, cur);
+    $('[data-calc-suite]').textContent = fmt(CFG.renouvellement[cur], cur);
+  }
+  form.addEventListener('change', function () {
+    if (!ouvert) { ouvert = true; track('calculateur_ouvert'); }
     calcul();
-  }
-
-  var packs = $('[data-packs]');
-  if (packs) {
-    (CFG.packs || []).forEach(function (p) {
-      if (!p.confirme || !p.mad || !p.xof) { return; }
-      var a = el('article', '', 'encart');
-      a.appendChild(el('h3', p.nom)); a.appendChild(el('p', p.contenu));
-      a.appendChild(el('p', fmt(p.mad, 'mad') + ' · ' + fmt(p.xof, 'xof'), 'pack__prix'));
-      packs.appendChild(a); packs.hidden = false;
-    });
-  }
-
-  var photo = $('[data-photographe]');
-  if (photo && CFG.photographe && CFG.photographe.confirme && CFG.photographe.texte) {
-    photo.textContent = CFG.photographe.texte; photo.hidden = false;
-  }
-
-  var qui = $('[data-qui]'), q = CFG.quiRepond;
-  if (qui && q && q.afficher && q.nom && q.fonction && q.presentation) {
-    var box = $('[data-qui-contenu]', qui);
-    if (q.photo) { var img = el('img'); img.src = q.photo; img.alt = q.nom; img.width = 160; img.height = 160; img.loading = 'lazy'; box.appendChild(img); }
-    var d = el('div');
-    d.appendChild(el('h3', q.nom)); d.appendChild(el('p', q.fonction)); d.appendChild(el('p', q.presentation));
-    if (q.email) { var a = el('a', q.email); a.href = 'mailto:' + q.email; d.appendChild(a); }
-    box.appendChild(d); qui.hidden = false;
-  }
-
-  var section = $('[data-preuves-clients]');
-  var bloc = $('[data-pilote]'), p = CFG.pilote;
-  var tem = $('[data-temoignages]');
-  var liste = (window.NEYBRAS_TEMOIGNAGES || []).filter(function (t) { return t.autorisation === true && t.texte && t.nom; });
-  if (tem && liste.length) {
-    liste.forEach(function (t) {
-      var f = el('figure', '', 'temoignage encart');
-      if (t.photo) { var i = el('img'); i.src = t.photo; i.alt = t.nom; i.width = 64; i.height = 64; i.loading = 'lazy'; f.appendChild(i); }
-      f.appendChild(el('blockquote', t.texte));
-      f.appendChild(el('figcaption', [t.nom, t.fonction, t.cabinet, t.ville, t.date].filter(Boolean).join(' · ')));
-      tem.appendChild(f);
-    });
-    tem.hidden = false; section.hidden = false;
-  } else if (bloc && p && p.actif === true && p.phrase) {
-    $('[data-pilote-phrase]', bloc).textContent = p.phrase;
-    var modalites = $('[data-pilote-modalites]', bloc);
-    if (p.avantage || p.places) {
-      modalites.textContent = [p.places ? 'Places proposées : ' + p.places + '.' : '', p.avantage].join(' ').trim();
-      modalites.hidden = false;
-    }
-    bloc.hidden = false; section.hidden = false;
-  }
+  });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.hidden = false;
+  calcul();
 })();

@@ -14,76 +14,46 @@ window.NEYBRAS_CONFIG = {
     { key: 'xof', label: 'F CFA TTC', iso: 'XOF' }
   ],
 
-  /* ── Refonte de conversion ──────────────────────────────────────────
-     Une valeur vide masque l'élément correspondant sur le site. */
-
-  /* Page de prise de rendez-vous (https://…). Vide : les boutons ouvrent WhatsApp. */
-  booking: { url: 'https://neybras.com/rendez-vous.html' },
-
-  /* Forfait annuel nom de domaine + hébergement (déjà publié sur /offres). */
-  hebergement: { mad: 1200, xof: 76000 },
-
-  /* Packs : À CONFIRMER PAR LE PROPRIÉTAIRE. Un pack ne s'affiche que si
-     confirme vaut true ET que ses deux prix (DH et F CFA) sont renseignés. */
-  packs: [
-    { nom: 'Pack Cabinet prêt à publier', contenu: 'Site Vitrine, deuxième langue, nom de domaine et hébergement la première année.',
-      mad: 14500, xof: null, confirme: false },
-    { nom: 'Pack Je m’installe', contenu: 'Site Essentiel, nom de domaine et hébergement la première année, aide à la présentation du cabinet.',
-      mad: null, xof: null, confirme: false }
-  ],
-
-  /* Photographe partenaire : affiché seulement si confirme vaut true. */
-  photographe: { confirme: false, texte: '' },
-
-  /* « Qui vous répond » : section masquée tant que afficher vaut false. */
-  quiRepond: { afficher: false, nom: '', fonction: '', presentation: '', photo: '', email: '' },
-
-  /* Programme cabinets pilotes. DÉSACTIVÉ tant que le propriétaire n'a pas confirmé la phrase.
-     Pour l'afficher : actif: true, et phrase = l'une des deux, selon le cas réel :
-     - aucun client référencé : 'Neybras cherche ses premiers cabinets partenaires.'
-     - déjà des clients : 'Nous ouvrons quelques places pour de nouveaux cabinets partenaires.' */
-  pilote: { actif: true, phrase: 'Neybras cherche ses premiers cabinets partenaires.', avantage: '', places: null },
+  /* Nom de domaine et hébergement : inclus la première année dans chaque pack,
+     puis facturés ce montant par an (offert aux abonnés Sérénité Numérique). */
+  renouvellement: { mad: 1500, xof: 95000 },
 
   offers: {
-    /* ── Sites web — prix fixes, sans « à partir de » ── */
+    /* ── Packs — prix fixes, tout compris la première année ── */
     essentiel: {
-      name: 'Site Essentiel',
-      price: { mad: 7000, xof: 450000 },
-      /* Français et anglais inclus ; option : version arabe (rtl). */
-      multilingue: { rtl: { mad: 2000, xof: 130000 } },
-      deliveryLine: 'Livraison : 7 jours ouvrés à compter de la réception de l’acompte et de la remise complète de vos éléments.',
+      name: 'Pack Cabinet Digital',
+      price: { mad: 6500, xof: 420000 },
+      deliveryLine: 'Livraison : 10 jours ouvrés à compter de la validation des textes par le cabinet.',
       paymentTitle: 'Paiement en deux fois',
       payments: [
         { label: 'à la commande (acompte)', pct: 50 },
         { label: 'à la livraison', pct: 50 }
       ],
-      microcopy: 'Offre Site Essentiel : {total}. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.'
+      microcopy: 'Pack Cabinet Digital : {total}. Paiement en deux fois : 50 % à la commande et 50 % à la livraison.'
     },
     vitrine: {
-      name: 'Site Vitrine',
-      price: { mad: 13500, xof: 860000 },
-      /* Français et anglais inclus ; option : version arabe (rtl). Le Site Autorité inclut les trois. */
-      multilingue: { rtl: { mad: 2500, xof: 160000 } },
-      deliveryLine: 'Livraison : 15 jours ouvrés à compter de la réception de l’acompte, de la tenue de l’entretien éditorial et de la remise complète de vos éléments.',
+      name: 'Pack Cabinet Référence',
+      price: { mad: 11500, xof: 735000 },
+      deliveryLine: 'Livraison : 3 semaines à compter de la validation des textes par le cabinet.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
         { label: 'à la commande', pct: 40 },
         { label: 'à la validation de la maquette', pct: 30 },
         { label: 'à la mise en ligne', pct: 30 }
       ],
-      microcopy: 'Offre Site Vitrine : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
+      microcopy: 'Pack Cabinet Référence : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
     },
     autorite: {
-      name: 'Site Autorité',
-      price: { mad: 21500, xof: 1370000 },
-      deliveryLine: 'Livraison : 3 à 4 semaines à compter de la réception de l’acompte, de l’entretien éditorial et des éléments complets.',
+      name: 'Pack Cabinet & Média',
+      price: { mad: 18000, xof: 1150000 },
+      deliveryLine: 'Livraison : 4 à 5 semaines à compter de la validation des textes par le cabinet.',
       paymentTitle: 'Paiement en trois fois',
       payments: [
         { label: 'à la commande', pct: 40 },
         { label: 'à la validation de la maquette', pct: 30 },
         { label: 'à la mise en ligne', pct: 30 }
       ],
-      microcopy: 'Offre Site Autorité : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
+      microcopy: 'Pack Cabinet & Média : {total}. Paiement en trois fois : 40 % à la commande, 30 % à la validation de la maquette, 30 % à la mise en ligne.'
     },
     /* Sérénité Numérique : abonnement en trois formules. La clé « serenite » sert aux
        cartes d'aperçu (prix d'entrée) ; les trois autres alimentent la page dédiée. */

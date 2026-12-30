@@ -1,34 +1,22 @@
 /* Neybras — interactions (vanilla, sans dépendance) */
-/* Bouton principal : lien de réservation s'il est renseigné (sinon WhatsApp, déjà dans la page) ;
-   barre fixe sur mobile. */
+/* Barre fixe sur mobile : maquette personnalisée et WhatsApp. */
 (function () {
   'use strict';
-  var url = (window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.booking && window.NEYBRAS_CONFIG.booking.url) || '';
   var wa = document.querySelector('.wa-float');
   if (wa && !document.querySelector('form[data-brief], form[data-rdv]')) {
     var bar = document.createElement('div');
     bar.className = 'barre-mobile';
     var a = document.createElement('a');
-    a.className = 'btn btn--bordeaux'; a.textContent = 'Réserver 30 min';
-    a.href = wa.href; a.target = '_blank'; a.rel = 'noopener';
-    a.setAttribute('data-booking', ''); a.setAttribute('data-cta', 'barre-reserver');
+    a.className = 'btn btn--bordeaux'; a.textContent = 'Recevoir une maquette';
+    a.href = '/brief-projet?demande=maquette';
+    a.setAttribute('data-principal', ''); a.setAttribute('data-cta', 'barre-maquette');
     var w = document.createElement('a');
     w.className = 'barre-mobile__wa'; w.href = wa.href; w.target = '_blank'; w.rel = 'noopener';
-    w.setAttribute('aria-label', 'Échanger 30 minutes sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
+    w.setAttribute('aria-label', 'Échanger 10 min sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
     w.innerHTML = wa.innerHTML;
     bar.appendChild(a); bar.appendChild(w);
     document.body.appendChild(bar);
     document.body.classList.add('a-barre');
-  }
-  if (/^https:\/\//.test(url)) {
-    /* Page du site : chemin relatif (aperçus et local compris), dans le même onglet. */
-    var site = ((window.NEYBRAS_CONFIG && window.NEYBRAS_CONFIG.site) || '') + '/';
-    var interne = url.indexOf(site) === 0;
-    var cible = interne ? url.slice(site.length - 1) : url;
-    document.querySelectorAll('[data-booking]').forEach(function (el) {
-      el.setAttribute('href', cible); el.setAttribute('data-reservation', '');
-      if (interne) { el.removeAttribute('target'); el.removeAttribute('rel'); }
-    });
   }
   /* Demande de rendez-vous : pas de créneau dans le passé */
   var aujourdhui = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
@@ -51,6 +39,12 @@
     }
     var typ = form.querySelector('[name="type_de_demande"]');
     if (typ && demande === 'devis') { typ.value = 'Demande de devis'; }
+    if (typ && demande === 'maquette') {
+      typ.value = 'Maquette personnalisée';
+      var titre = document.querySelector('[data-brief-titre]'), intro = document.querySelector('[data-brief-intro]');
+      if (titre) { titre.textContent = 'Recevez une maquette personnalisée pour votre cabinet.'; }
+      if (intro) { intro.textContent = 'Cinq champs suffisent. Nous revenons vers vous sous 24 heures ouvrées pour préparer votre maquette. Sans engagement.'; }
+    }
     var kind = document.querySelector('[data-form-kind]');
     if (kind && typ) {
       var showKind = function () { kind.textContent = typ.value; };
@@ -117,8 +111,8 @@
     if (!el || typeof window.gtag !== 'function') { return; }
     var href = el.getAttribute('href') || '';
     window.gtag('event', 'cta_click', { cta_id: el.getAttribute('data-cta'), link_url: href });
-    if (el.hasAttribute('data-booking')) { window.gtag('event', 'cta_principal'); }
-    if (el.hasAttribute('data-reservation')) { window.gtag('event', 'reservation_clic'); }
+    if (el.hasAttribute('data-principal')) { window.gtag('event', 'cta_principal'); }
+    if (href.indexOf('/rendez-vous') === 0) { window.gtag('event', 'reservation_clic'); }
     if (href.indexOf('wa.me') !== -1) { window.gtag('event', 'whatsapp_clic'); }
   });
 
@@ -142,7 +136,7 @@
 (function () {
   'use strict';
   if (!window.fetch || !window.FormData) { return; }
-  var wa = 'https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20r%C3%A9server%2030%20minutes.';
+  var wa = 'https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet.';
   document.querySelectorAll('form[data-brief], form[data-rdv]').forEach(function (form) {
     var bouton = form.querySelector('button[type="submit"]');
     if (!bouton) { return; }
@@ -192,9 +186,10 @@
 (function () {
   'use strict';
   /* Anciens liens partagés (neybras.com/#contact, /#offres) -> pages dédiées */
-  var legacy = { '#contact': '/contact', '#offres': '/offres' };
+  var legacy = { '#contact': '/contact', '#offres': '/offres', '#faq': '/faq', '#budget': '/offres#budget', '#comment-ca-marche': '/offres#comment-ca-marche' };
   if ((location.pathname === '/' || location.pathname === '/index') && legacy[location.hash]) {
-    location.replace(legacy[location.hash] + location.search);
+    var cible = legacy[location.hash].split('#');
+    location.replace(cible[0] + location.search + (cible[1] ? '#' + cible[1] : ''));
     return;
   }
   /* Liens d'ancre internes : défilement sans écrire le # dans l'URL */
