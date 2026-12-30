@@ -12,7 +12,7 @@
     a.setAttribute('data-principal', ''); a.setAttribute('data-cta', 'barre-maquette');
     var w = document.createElement('a');
     w.className = 'barre-mobile__wa'; w.href = wa.href; w.target = '_blank'; w.rel = 'noopener';
-    w.setAttribute('aria-label', 'Échanger 10 min sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
+    w.setAttribute('aria-label', 'Échanger 20 min sur WhatsApp'); w.setAttribute('data-cta', 'barre-whatsapp');
     w.innerHTML = wa.innerHTML;
     bar.appendChild(a); bar.appendChild(w);
     document.body.appendChild(bar);
@@ -136,7 +136,7 @@
 (function () {
   'use strict';
   if (!window.fetch || !window.FormData) { return; }
-  var wa = 'https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2010%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet.';
+  var wa = 'https://wa.me/212695199559?text=Bonjour%20Neybras%2C%20je%20souhaite%20%C3%A9changer%2020%20minutes%20au%20sujet%20du%20site%20de%20mon%20cabinet.';
   document.querySelectorAll('form[data-brief], form[data-rdv]').forEach(function (form) {
     var bouton = form.querySelector('button[type="submit"]');
     if (!bouton) { return; }
